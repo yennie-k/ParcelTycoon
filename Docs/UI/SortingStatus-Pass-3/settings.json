@@ -1,0 +1,61 @@
+{
+  "font": "LiberationSans SDF (existing)",
+  "fontSize": 10,
+  "autoSize": false,
+  "titlePercent": 55,
+  "currentCountPercent": 110,
+  "capacityPercent": 55,
+  "lineHeightPercent": 110,
+  "outlineWidth": 0.18,
+  "alignment": "Center",
+  "rect": [
+    6,
+    3.2
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "beforeWorldInput": [
+    -3.5,
+    2.1,
+    2
+  ],
+  "beforeWorldOutput": [
+    3.5,
+    2.1,
+    2
+  ],
+  "afterWorldInput": [
+    -6,
+    1.6,
+    -1
+  ],
+  "afterWorldOutput": [
+    6,
+    1.6,
+    -1
+  ],
+  "afterLocalInput": [
+    -4.5,
+    1.6,
+    -2
+  ],
+  "afterLocalOutput": [
+    7.5,
+    1.6,
+    -2
+  ],
+  "fullCountColor": "#FF786E",
+  "capacityColor": "#DDE7F1",
+  "captureSizes": [
+    [
+      1920,
+      1080
+    ],
+    [
+      960,
+      540
+    ]
+  ]
+}

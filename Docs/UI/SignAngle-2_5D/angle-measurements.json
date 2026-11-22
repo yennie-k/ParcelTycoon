@@ -1,0 +1,794 @@
+[
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: edit; position=(0.00000, 12.00000, -10.00000); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignBorder; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignFace; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignAccent; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignBorder; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignFace; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignAccent; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: play-entry; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: play-first-update; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: empty; position=(0.00000, 12.99996, -9.50005); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: full-5; position=(0.00000, 12.99998, -9.50002); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: full-10; position=(0.00000, 12.99999, -9.50001); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: full-10-camera-left; position=(-2.41674, 13.00000, -7.08327); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: full-10-camera-right; position=(2.78548, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: worker-delivery; position=(2.78549, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: player-nearby; position=(1.23270, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CAMERA: output-worker-working; position=(1.23259, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "before",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: edit; position=(0.00000, 12.00000, -10.00000); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: edit; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: play-entry; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-entry; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: play-first-update; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: play-first-update; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: empty; position=(0.00000, 12.99995, -9.50004); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: empty; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: full-5; position=(0.00000, 12.99998, -9.50001); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-5; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: full-10; position=(0.00000, 12.99999, -9.50001); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: full-10-camera-left; position=(-2.41675, 13.00000, -7.08327); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: full-10-camera-right; position=(2.86313, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: worker-delivery; position=(2.86314, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: worker-delivery; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: player-nearby; position=(1.31038, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: player-nearby; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CAMERA: output-worker-working; position=(1.31023, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  },
+  {
+    "phase": "after",
+    "measurement": "ANGLE_CHILD: output-worker-working; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)"
+  }
+]

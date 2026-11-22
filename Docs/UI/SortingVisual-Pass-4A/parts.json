@@ -1,0 +1,496 @@
+[
+  {
+    "name": "Slat5",
+    "localPosition": [
+      0.5400001,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "InputAccent",
+    "localPosition": [
+      -1.32,
+      2.12,
+      0.0
+    ],
+    "localScale": [
+      0.18,
+      0.1,
+      1.7
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Foot4",
+    "localPosition": [
+      1.05,
+      0.1,
+      0.6
+    ],
+    "localScale": [
+      0.45,
+      0.2,
+      0.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "FrontRail",
+    "localPosition": [
+      0.0,
+      2.105,
+      -0.87
+    ],
+    "localScale": [
+      2.75,
+      0.1,
+      0.1
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Body",
+    "localPosition": [
+      0.0,
+      0.775,
+      0.0
+    ],
+    "localScale": [
+      2.8,
+      1.35,
+      1.8
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Slat2",
+    "localPosition": [
+      -0.53999996,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "RightRoller",
+    "localPosition": [
+      1.14,
+      2.1,
+      0.0
+    ],
+    "localScale": [
+      0.16,
+      0.7,
+      0.16
+    ],
+    "localRotationQuaternion": [
+      0.7071068,
+      0.0,
+      0.0,
+      0.7071068
+    ]
+  },
+  {
+    "name": "OutputAccent",
+    "localPosition": [
+      1.32,
+      2.12,
+      0.0
+    ],
+    "localScale": [
+      0.18,
+      0.1,
+      1.7
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Support2",
+    "localPosition": [
+      -1.15,
+      1.65,
+      0.65
+    ],
+    "localScale": [
+      0.18,
+      0.5,
+      0.18
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "BackRail",
+    "localPosition": [
+      0.0,
+      2.105,
+      0.87
+    ],
+    "localScale": [
+      2.75,
+      0.1,
+      0.1
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Belt",
+    "localPosition": [
+      0.0,
+      2.1,
+      0.0
+    ],
+    "localScale": [
+      2.3,
+      0.12,
+      1.5
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Slat6",
+    "localPosition": [
+      0.9000001,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Support3",
+    "localPosition": [
+      1.15,
+      1.65,
+      -0.65
+    ],
+    "localScale": [
+      0.18,
+      0.5,
+      0.18
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "LeftRoller",
+    "localPosition": [
+      -1.14,
+      2.1,
+      0.0
+    ],
+    "localScale": [
+      0.16,
+      0.7,
+      0.16
+    ],
+    "localRotationQuaternion": [
+      0.7071068,
+      0.0,
+      0.0,
+      0.7071068
+    ]
+  },
+  {
+    "name": "Slat3",
+    "localPosition": [
+      -0.17999995,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Slat4",
+    "localPosition": [
+      0.18000007,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Support4",
+    "localPosition": [
+      1.15,
+      1.65,
+      0.65
+    ],
+    "localScale": [
+      0.18,
+      0.5,
+      0.18
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "DeckFrame",
+    "localPosition": [
+      0.0,
+      1.95,
+      0.0
+    ],
+    "localScale": [
+      2.9,
+      0.24,
+      1.9
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "FixedLamp",
+    "localPosition": [
+      1.2,
+      2.29,
+      -0.75
+    ],
+    "localScale": [
+      0.18,
+      0.18,
+      0.18
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "LampBase",
+    "localPosition": [
+      1.2,
+      2.16,
+      -0.75
+    ],
+    "localScale": [
+      0.25,
+      0.08,
+      0.25
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "SortingVisualRoot",
+    "localPosition": [
+      1.5,
+      0.0,
+      4.0
+    ],
+    "localScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Support1",
+    "localPosition": [
+      -1.15,
+      1.65,
+      -0.65
+    ],
+    "localScale": [
+      0.18,
+      0.5,
+      0.18
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Foot1",
+    "localPosition": [
+      -1.05,
+      0.1,
+      -0.6
+    ],
+    "localScale": [
+      0.45,
+      0.2,
+      0.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Slat1",
+    "localPosition": [
+      -0.9,
+      2.17,
+      0.0
+    ],
+    "localScale": [
+      0.08,
+      0.02,
+      1.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Foot3",
+    "localPosition": [
+      1.05,
+      0.1,
+      -0.6
+    ],
+    "localScale": [
+      0.45,
+      0.2,
+      0.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "name": "Foot2",
+    "localPosition": [
+      -1.05,
+      0.1,
+      0.6
+    ],
+    "localScale": [
+      0.45,
+      0.2,
+      0.4
+    ],
+    "localRotationQuaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+]

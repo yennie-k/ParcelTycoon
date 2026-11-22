@@ -1,0 +1,140 @@
+=== before ===
+LABEL_COORDINATES: InputCapacityText; world=(-6.4000, 1.6000, 1.4000); local=(-4.9000, 1.6000, 0.4000); anchored=(-4.9000, 1.6000); size=10; scale=(1.0000, 1.0000, 1.0000)
+LABEL_COORDINATES: OutputCapacityText; world=(5.7000, 1.6000, 2.4000); local=(7.2000, 1.6000, 1.4000); anchored=(7.2000, 1.6000); size=10; scale=(1.0000, 1.0000, 1.0000)
+LABEL_OVERLAP: empty; InputCapacityText; glyph/body projected intersections=0; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: empty; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_OVERLAP: full-5; InputCapacityText; glyph/body projected intersections=0; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: full-5; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_OVERLAP: full-10; InputCapacityText; glyph/body projected intersections=0; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: full-10; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_OVERLAP: full-10-camera-left; InputCapacityText; glyph/body projected intersections=0; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: full-10-camera-left; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_FOLLOW_LEFT_PASS: player delta=(-2.417, 0.000, 2.417); camera delta=(-2.417, 0.938, 2.886)
+LABEL_OVERLAP: full-10-camera-right; InputCapacityText; glyph/body projected intersections=0; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: full-10-camera-right; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_FOLLOW_RIGHT_PASS: player=(2.863, 1.000, 2.917); camera=(2.863, 13.000, -7.083)
+LABEL_OVERLAP: worker-delivery; InputCapacityText; glyph/body projected intersections=2; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: worker-delivery; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+LABEL_OVERLAP: player-nearby; InputCapacityText; glyph/body projected intersections=1; world=(-6.400, 1.600, 1.400)
+LABEL_OVERLAP: player-nearby; OutputCapacityText; glyph/body projected intersections=0; world=(5.700, 1.600, 2.400)
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; worker delivery and moving player; both resolutions
+=== build-final ===
+FACILITY_BUILD_PASS: output surface Y=.25; existing stacks unchanged; all new decoration has zero physics
+=== final-play ===
+LABEL_COORDINATES: InputCapacityText; world=(-3.0000, 0.6500, 1.7000); local=(-1.5000, 0.6500, 0.7000); anchored=(-1.5000, 0.6500); size=10; scale=(0.5500, 0.5500, 0.5500)
+LABEL_COORDINATES: OutputCapacityText; world=(3.5000, 0.6500, 2.7000); local=(5.0000, 0.6500, 1.7000); anchored=(5.0000, 0.6500); size=10; scale=(0.5500, 0.5500, 0.5500)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_OVERLAP: empty; InputCapacityText; glyph/body projected intersections=0; world=(-3.000, 0.650, 1.700)
+LABEL_OVERLAP: empty; OutputCapacityText; glyph/body projected intersections=0; world=(3.500, 0.650, 2.700)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: full-5; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: full-5; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: full-5; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-5; InputCapacityText; ParcelBox(Clone); U
+LABEL_OVERLAP: full-5; InputCapacityText; glyph/body projected intersections=4; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: full-5; OutputCapacityText; ParcelBox(Clone); O
+FACILITY_BODY_PROJECTION: full-5; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-5; OutputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-5; OutputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-5; OutputCapacityText; ParcelBox(Clone); U
+LABEL_OVERLAP: full-5; OutputCapacityText; glyph/body projected intersections=5; world=(3.500, 0.650, 2.700)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10; InputCapacityText; ParcelBox(Clone); T
+LABEL_OVERLAP: full-10; InputCapacityText; glyph/body projected intersections=6; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: full-10; OutputCapacityText; ParcelBox(Clone); O
+FACILITY_BODY_PROJECTION: full-10; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10; OutputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-10; OutputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10; OutputCapacityText; ParcelBox(Clone); U
+LABEL_OVERLAP: full-10; OutputCapacityText; glyph/body projected intersections=5; world=(3.500, 0.650, 2.700)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; Player; P
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; Player; U
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-10-camera-left; InputCapacityText; Player; T
+LABEL_OVERLAP: full-10-camera-left; InputCapacityText; glyph/body projected intersections=8; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: full-10-camera-left; OutputCapacityText; ParcelBox(Clone); O
+FACILITY_BODY_PROJECTION: full-10-camera-left; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-left; OutputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-10-camera-left; OutputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10-camera-left; OutputCapacityText; ParcelBox(Clone); U
+LABEL_OVERLAP: full-10-camera-left; OutputCapacityText; glyph/body projected intersections=5; world=(3.500, 0.650, 2.700)
+LABEL_FOLLOW_LEFT_PASS: player delta=(-2.417, 0.000, 2.417); camera delta=(-2.417, 0.938, 2.886)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-10-camera-right; InputCapacityText; ParcelBox(Clone); T
+LABEL_OVERLAP: full-10-camera-right; InputCapacityText; glyph/body projected intersections=7; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; ParcelBox(Clone); O
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; Player; O
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; Player; U
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; Player; T
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; Player; 1
+FACILITY_BODY_PROJECTION: full-10-camera-right; OutputCapacityText; Player; 0
+LABEL_OVERLAP: full-10-camera-right; OutputCapacityText; glyph/body projected intersections=10; world=(3.500, 0.650, 2.700)
+LABEL_FOLLOW_RIGHT_PASS: player=(2.863, 1.000, 2.917); camera=(2.863, 13.000, -7.083)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: worker-delivery; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: worker-delivery; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: worker-delivery; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: worker-delivery; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: worker-delivery; InputCapacityText; ParcelBox(Clone); T
+LABEL_OVERLAP: worker-delivery; InputCapacityText; glyph/body projected intersections=5; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: worker-delivery; OutputCapacityText; Player; O
+FACILITY_BODY_PROJECTION: worker-delivery; OutputCapacityText; Player; U
+FACILITY_BODY_PROJECTION: worker-delivery; OutputCapacityText; Player; T
+FACILITY_BODY_PROJECTION: worker-delivery; OutputCapacityText; Player; 0
+LABEL_OVERLAP: worker-delivery; OutputCapacityText; glyph/body projected intersections=4; world=(3.500, 0.650, 2.700)
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_OVERLAP: player-nearby; InputCapacityText; glyph/body projected intersections=0; world=(-3.000, 0.650, 1.700)
+LABEL_OVERLAP: player-nearby; OutputCapacityText; glyph/body projected intersections=0; world=(3.500, 0.650, 2.700)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); I
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); N
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: output-worker-working; InputCapacityText; ParcelBox(Clone); T
+LABEL_OVERLAP: output-worker-working; InputCapacityText; glyph/body projected intersections=6; world=(-3.000, 0.650, 1.700)
+FACILITY_BODY_PROJECTION: output-worker-working; OutputCapacityText; ParcelBox(Clone); O
+FACILITY_BODY_PROJECTION: output-worker-working; OutputCapacityText; ParcelBox(Clone); U
+FACILITY_BODY_PROJECTION: output-worker-working; OutputCapacityText; ParcelBox(Clone); T
+FACILITY_BODY_PROJECTION: output-worker-working; OutputCapacityText; ParcelBox(Clone); P
+FACILITY_BODY_PROJECTION: output-worker-working; OutputCapacityText; ParcelBox(Clone); U
+LABEL_OVERLAP: output-worker-working; OutputCapacityText; glyph/body projected intersections=5; world=(3.500, 0.650, 2.700)
+FACILITY_OUTPUT_WORKER_PASS: actual WorkerAI working near output platform
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; both workers and moving player; both resolutions
+=== regression-final ===
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+SORTING_PAD_VIEW_PASS: before=(0.53304, 0.54355, 16.21873); after=(0.50042, 0.58583, 16.94329); delta=(-0.03262, 0.04227, 0.72456)
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.

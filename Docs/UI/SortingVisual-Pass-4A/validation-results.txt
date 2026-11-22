@@ -1,0 +1,34 @@
+=== build ===
+VISUAL_BUILD_PASS: 25 primitives, 5 URP materials; world root (0,0,5); zero physics components
+
+=== before ===
+STATUS_STATE_PASS: 0 / 5 both labels; before
+STATUS_STATE_PASS: 5 / 5 both labels; before
+STATUS_STATE_PASS: 0 / 10 both labels; before
+STATUS_STATE_PASS: 10 / 10 both labels; before
+STATUS_DYNAMIC_PASS: actual sorting coroutine, input=8, output=1
+STATUS_FOLLOW_PASS: real CameraFollow enabled; camera delta=(3.0932, 0.0000, 0.0000); player delta=(3.2561, 0.0000, 0.0000); worker delta=(4.3379, 0.0000, 1.7148)
+STATUS_PLAY_PASS: before; 8 capacity/count combinations, 2 resolutions, full colors, live sorting, workers, player and camera follow
+
+=== after ===
+STATUS_STATE_PASS: 0 / 5 both labels; after
+VISUAL_CONTACT_PASS: belt top=2.18; box bottom=2.2; gap=0.01999974; zero physics components; all parts inside original XZ footprint; no current-box intersection
+STATUS_STATE_PASS: 5 / 5 both labels; after
+STATUS_STATE_PASS: 0 / 10 both labels; after
+STATUS_STATE_PASS: 10 / 10 both labels; after
+STATUS_DYNAMIC_PASS: actual sorting coroutine, input=8, output=1
+STATUS_FOLLOW_PASS: real CameraFollow enabled; camera delta=(3.0892, 0.0000, 0.0000); player delta=(3.2519, 0.0000, 0.0000); worker delta=(4.3378, 0.0000, 1.7149)
+STATUS_PLAY_PASS: after; 8 capacity/count combinations, 2 resolutions, full colors, live sorting, workers, player and camera follow
+
+=== regression ===
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+
+=== workers ===
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.

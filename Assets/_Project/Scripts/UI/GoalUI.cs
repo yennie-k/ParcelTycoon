@@ -1,7 +1,6 @@
 using GoalId = ProgressionManager.GoalId;
 using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class GoalUI : MonoBehaviour
 {
@@ -12,47 +11,9 @@ public class GoalUI : MonoBehaviour
     private TMP_FontAsset checkedFont;
     private (int A, int B, int C, int D, int E, int F, int G, int H) checkedProgress;
 
-    private Texture2D roundedTexture;
-    private Sprite roundedSprite;
-    private Image panelImage;
-
     private void OnEnable()
     {
         checkedGoal = null;
-        SetupRoundedPanel();
-    }
-
-    private void SetupRoundedPanel()
-    {
-        if (goalText == null || goalText.transform.parent == null) return;
-        panelImage = goalText.transform.parent.GetComponent<Image>();
-        if (panelImage == null || panelImage.sprite != null) return;
-        // Small local UI texture; no downloaded image or shared asset modification.
-        const int size = 64;
-        const float radius = 12f;
-        roundedTexture = new Texture2D(size, size, TextureFormat.RGBA32, false);
-        roundedTexture.name = "GoalPanel Rounded Background";
-        roundedTexture.wrapMode = TextureWrapMode.Clamp;
-        for (int y = 0; y < size; y++)
-            for (int x = 0; x < size; x++)
-            {
-                float dx = Mathf.Max(radius - (x + 0.5f), (x + 0.5f) - (size - radius));
-                float dy = Mathf.Max(radius - (y + 0.5f), (y + 0.5f) - (size - radius));
-                float distance = Mathf.Sqrt(Mathf.Max(0f, dx) * Mathf.Max(0f, dx) + Mathf.Max(0f, dy) * Mathf.Max(0f, dy));
-                roundedTexture.SetPixel(x, y, new Color(1f, 1f, 1f, Mathf.Clamp01(radius - distance + 0.5f)));
-            }
-        roundedTexture.Apply(false, true);
-        roundedSprite = Sprite.Create(roundedTexture, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f),
-            100f, 0, SpriteMeshType.FullRect, new Vector4(radius, radius, radius, radius));
-        panelImage.sprite = roundedSprite;
-        panelImage.type = Image.Type.Sliced;
-    }
-
-    private void OnDestroy()
-    {
-        if (panelImage != null && panelImage.sprite == roundedSprite) panelImage.sprite = null;
-        if (roundedSprite != null) Destroy(roundedSprite);
-        if (roundedTexture != null) Destroy(roundedTexture);
     }
 
     private void Update() { RefreshGoal(); }
@@ -76,10 +37,10 @@ public class GoalUI : MonoBehaviour
         bool complete = goal == GoalId.Complete;
         string header = complete ? "GROWTH COMPLETE" : "NEXT GOAL";
         string color = complete ? "#F5C86C" : "#45E0CE";
-        string text = $"<size=55%><color={color}>{header}</color></size>\n<color=#FFFFFF>{title}</color>";
+        string text = $"<size=18><color={color}>{header}</color></size>\n<color=#FFFFFF>{title}</color>";
         string detail = FormatProgress(goal, progress, true);
         if (!Supports(detail)) detail = FormatProgress(goal, progress, false);
-        if (detail.Length > 0) text += $"\n<size=65%><color=#DDE7F1>{detail}</color></size>";
+        if (detail.Length > 0) text += $"\n<size=24><color=#DDE7F1>{detail}</color></size>";
         if (goalText.text != text) goalText.text = text;
     }
 

@@ -1,0 +1,82 @@
+{
+  "changed_scene_ids": [
+    "46161708",
+    "46161711",
+    "201211470",
+    "201211471",
+    "201211472",
+    "1176837654",
+    "1176837655",
+    "1380501649",
+    "1380501651"
+  ],
+  "new_panel_component_ids": [
+    "900000010",
+    "900000011"
+  ],
+  "all_other_scene_blocks_identical": true,
+  "money_before": {
+    "panel": [
+      260,
+      80
+    ],
+    "position": [
+      30,
+      -30
+    ],
+    "font": "Liberation Sans",
+    "size": 40
+  },
+  "money_after": {
+    "panel": [
+      360,
+      88
+    ],
+    "position": [
+      30,
+      -30
+    ],
+    "font": "Noto Sans KR",
+    "weight": 700,
+    "size_range": [
+      28,
+      40
+    ]
+  },
+  "goal_before": {
+    "panel": [
+      700,
+      180
+    ],
+    "position": [
+      0,
+      -24
+    ],
+    "size_range": [
+      28,
+      40
+    ],
+    "header": "55%",
+    "detail": "65%"
+  },
+  "goal_after": {
+    "panel": [
+      700,
+      180
+    ],
+    "position": [
+      0,
+      -24
+    ],
+    "size_range": [
+      30,
+      36
+    ],
+    "header": 18,
+    "detail": 24,
+    "padding": [
+      24,
+      16
+    ]
+  }
+}

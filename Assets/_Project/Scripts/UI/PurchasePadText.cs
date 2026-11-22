@@ -13,7 +13,7 @@ public static class PurchasePadText
             case "직원 운반량": name = "직원\n운반량"; break;
             case "직원 이동 속도": name = "직원 이동\n속도"; break;
         }
-        return $"<b>{name}</b>\n";
+        return $"<size=95%><b>{name}</b></size>\n";
     }
 
     private static string Price(int cost, int paid)
@@ -23,17 +23,17 @@ public static class PurchasePadText
 
     public static string Purchase(string name, int cost, int paid)
     {
-        return Title(name) + $"<size=60%><b>{Price(cost, paid)}</b></size>";
+        return Title(name) + $"<size=80%><b>{Price(cost, paid)}</b></size>";
     }
 
     public static string Upgrade(string name, int level, bool canUpgrade, int cost, int paid,
         string currentEffect = "", string nextEffect = "")
     {
         if (!canUpgrade)
-            return Title(name) + $"<size=78%>Lv.{level}  <b>MAX</b></size>\n<size=70%>{currentEffect}</size>";
+            return Title(name) + $"<size=70%>Lv.{level}</size>  <size=80%><b>MAX</b></size>\n<size=60%><color=#2D3946>{currentEffect}</color></size>";
         string effect = string.IsNullOrEmpty(currentEffect) ? "" :
-            $"<size=70%>{currentEffect} → {nextEffect}</size>\n";
-        return Title(name) + $"<size=78%>Lv.{level} → Lv.{level + 1}</size>\n" +
-            effect + $"<size=60%><b>{Price(cost, paid)}</b></size>";
+            $"<size=60%><color=#2D3946>{currentEffect} → {nextEffect}</color></size>\n";
+        return Title(name) + $"<size=70%>Lv.{level} → Lv.{level + 1}</size>\n" +
+            effect + $"<size=80%><b>{Price(cost, paid)}</b></size>";
     }
 }

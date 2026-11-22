@@ -1,0 +1,33 @@
+=== before ===
+STATUS_SETTINGS: InputCapacityText; pos=(-3.5000, 2.1000, 2.0000); local=(-2.0000, 2.1000, 1.0000); scale=(1.0000, 1.0000, 1.0000); rect=(x:-3.00, y:-1.60, width:6.00, height:3.20); font=LiberationSans SDF; size=10; pivot=(0.50, 0.50); alignment=Center
+STATUS_SETTINGS: OutputCapacityText; pos=(3.5000, 2.1000, 2.0000); local=(5.0000, 2.1000, 1.0000); scale=(1.0000, 1.0000, 1.0000); rect=(x:-3.00, y:-1.60, width:6.00, height:3.20); font=LiberationSans SDF; size=10; pivot=(0.50, 0.50); alignment=Center
+STATUS_STATE_PASS: 0 / 5 both labels; before
+STATUS_STATE_PASS: 5 / 5 both labels; before
+STATUS_STATE_PASS: 0 / 10 both labels; before
+STATUS_STATE_PASS: 10 / 10 both labels; before
+STATUS_DYNAMIC_PASS: actual sorting coroutine, input=8, output=1
+STATUS_FOLLOW_PASS: real CameraFollow enabled; camera delta=(3.0689, 0.0000, 0.0000); player delta=(3.2318, 0.0000, 0.0000); worker delta=(4.3339, 0.0000, 1.7143)
+STATUS_PLAY_PASS: before; 8 capacity/count combinations, 2 resolutions, full colors, live sorting, workers, player and camera follow
+
+=== after ===
+STATUS_SETTINGS: InputCapacityText; pos=(-6.0000, 1.6000, -1.0000); local=(-4.5000, 1.6000, -2.0000); scale=(1.0000, 1.0000, 1.0000); rect=(x:-3.00, y:-1.60, width:6.00, height:3.20); font=LiberationSans SDF; size=10; pivot=(0.50, 0.50); alignment=Center
+STATUS_SETTINGS: OutputCapacityText; pos=(6.0000, 1.6000, -1.0000); local=(7.5000, 1.6000, -2.0000); scale=(1.0000, 1.0000, 1.0000); rect=(x:-3.00, y:-1.60, width:6.00, height:3.20); font=LiberationSans SDF; size=10; pivot=(0.50, 0.50); alignment=Center
+STATUS_STATE_PASS: 0 / 5 both labels; after
+STATUS_STATE_PASS: 5 / 5 both labels; after
+STATUS_STATE_PASS: 0 / 10 both labels; after
+STATUS_STATE_PASS: 10 / 10 both labels; after
+STATUS_DYNAMIC_PASS: actual sorting coroutine, input=8, output=1
+STATUS_FOLLOW_PASS: real CameraFollow enabled; camera delta=(3.0776, 0.0000, 0.0000); player delta=(3.2401, 0.0000, 0.0000); worker delta=(4.3381, 0.0000, 1.7149)
+STATUS_PLAY_PASS: after; 8 capacity/count combinations, 2 resolutions, full colors, live sorting, workers, player and camera follow
+
+=== regression ===
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+
+PROTECTED_PASS: 307 pre-existing files unchanged; only 4 specified MainScene text blocks changed; all other blocks byte-identical.
+Git diff --check: PASS. No commit/push/main change.

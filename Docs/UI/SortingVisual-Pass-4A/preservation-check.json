@@ -1,0 +1,27 @@
+{
+  "unchangedExistingFiles": 333,
+  "modifiedExistingSceneBlocks": [
+    "1573821830",
+    "2081470891"
+  ],
+  "newSceneBlocks": 102,
+  "newPrimitives": 25,
+  "newMaterials": 5,
+  "newColliders": 0,
+  "newRigidbodies": 0,
+  "rootLocal": [
+    1.5,
+    0,
+    4
+  ],
+  "rootWorld": [
+    0,
+    0,
+    5
+  ],
+  "originalVisualRendererEnabled": false,
+  "originalColliderPreserved": true,
+  "beltTop": 2.18,
+  "sortingBoxBottom": 2.2,
+  "gap": 0.02
+}

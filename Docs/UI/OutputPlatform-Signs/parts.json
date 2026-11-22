@@ -1,0 +1,402 @@
+[
+  {
+    "name": "SignStem",
+    "transformId": 134712058,
+    "parentTransform": 1181760052,
+    "localPosition": [
+      0.0,
+      0.36,
+      -1.24
+    ],
+    "localScale": [
+      0.16,
+      0.42,
+      0.12
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "BackRim",
+    "transformId": 200593276,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.2,
+      1.5
+    ],
+    "localScale": [
+      1.5,
+      0.1,
+      0.1
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "SignBracket",
+    "transformId": 314190639,
+    "parentTransform": 1181760052,
+    "localPosition": [
+      0.0,
+      0.18,
+      -1.0699999
+    ],
+    "localScale": [
+      0.22,
+      0.16,
+      0.55
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "DeckA",
+    "transformId": 486843642,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.2,
+      -0.75
+    ],
+    "localScale": [
+      1.38,
+      0.1,
+      1.36
+    ],
+    "material": "SortingBody"
+  },
+  {
+    "name": "RightRim",
+    "transformId": 497415138,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.8,
+      0.2,
+      0.0
+    ],
+    "localScale": [
+      0.1,
+      0.1,
+      3.1
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "PalletBase",
+    "transformId": 638058344,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.075,
+      0.0
+    ],
+    "localScale": [
+      1.7,
+      0.15,
+      3.1
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "SignBorder",
+    "transformId": 797782025,
+    "parentTransform": 2100000021,
+    "localPosition": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "localScale": [
+      3.6,
+      2.8,
+      0.16
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "CenterSeam",
+    "transformId": 975037991,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.19,
+      0.0
+    ],
+    "localScale": [
+      1.38,
+      0.08,
+      0.1
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "OutputVisualRoot",
+    "transformId": 1018364752,
+    "parentTransform": 1099423207,
+    "localPosition": [
+      1.87,
+      0.0,
+      4.75
+    ],
+    "localScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "material": null
+  },
+  {
+    "name": "OutputStripeAR",
+    "transformId": 1125856943,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.61,
+      0.252,
+      -0.75
+    ],
+    "localScale": [
+      0.065,
+      0.004,
+      0.95
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "InputSignRoot",
+    "transformId": 1181760052,
+    "parentTransform": 1099423207,
+    "localPosition": [
+      -4.63,
+      0.0,
+      3.0
+    ],
+    "localScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "material": null
+  },
+  {
+    "name": "LeftRim",
+    "transformId": 1213991590,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      -0.8,
+      0.2,
+      0.0
+    ],
+    "localScale": [
+      0.1,
+      0.1,
+      3.1
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "SignFace",
+    "transformId": 1362146760,
+    "parentTransform": 2100000011,
+    "localPosition": [
+      0.0,
+      0.0,
+      0.055
+    ],
+    "localScale": [
+      3.42,
+      2.62,
+      0.04
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "OutputStripeAL",
+    "transformId": 1386878357,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      -0.61,
+      0.252,
+      -0.75
+    ],
+    "localScale": [
+      0.065,
+      0.004,
+      0.95
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "FrontRim",
+    "transformId": 1436364211,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.2,
+      -1.5
+    ],
+    "localScale": [
+      1.5,
+      0.1,
+      0.1
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "SignAccent",
+    "transformId": 1481215067,
+    "parentTransform": 2100000021,
+    "localPosition": [
+      0.0,
+      1.2,
+      0.025
+    ],
+    "localScale": [
+      3.05,
+      0.065,
+      0.02
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "OutputStripeBL",
+    "transformId": 1496504947,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      -0.61,
+      0.252,
+      0.75
+    ],
+    "localScale": [
+      0.065,
+      0.004,
+      0.95
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "OutputStripeBR",
+    "transformId": 1711180739,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.61,
+      0.252,
+      0.75
+    ],
+    "localScale": [
+      0.065,
+      0.004,
+      0.95
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "SignStem",
+    "transformId": 1760245353,
+    "parentTransform": 2086048981,
+    "localPosition": [
+      0.0,
+      0.36,
+      -1.99
+    ],
+    "localScale": [
+      0.16,
+      0.42,
+      0.12
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "DeckB",
+    "transformId": 1798963279,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.2,
+      0.75
+    ],
+    "localScale": [
+      1.38,
+      0.1,
+      1.36
+    ],
+    "material": "SortingBody"
+  },
+  {
+    "name": "SignFace",
+    "transformId": 1823315433,
+    "parentTransform": 2100000021,
+    "localPosition": [
+      0.0,
+      0.0,
+      0.055
+    ],
+    "localScale": [
+      3.42,
+      2.62,
+      0.04
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "SignBorder",
+    "transformId": 1835952447,
+    "parentTransform": 2100000011,
+    "localPosition": [
+      0.0,
+      0.0,
+      0.16
+    ],
+    "localScale": [
+      3.6,
+      2.8,
+      0.16
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "SignAccent",
+    "transformId": 1990039361,
+    "parentTransform": 2100000011,
+    "localPosition": [
+      0.0,
+      1.2,
+      0.025
+    ],
+    "localScale": [
+      3.05,
+      0.065,
+      0.02
+    ],
+    "material": "SortingInput"
+  },
+  {
+    "name": "OutputSignRoot",
+    "transformId": 2086048981,
+    "parentTransform": 1018364752,
+    "localPosition": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "localScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "material": null
+  },
+  {
+    "name": "SignBracket",
+    "transformId": 2094292084,
+    "parentTransform": 2086048981,
+    "localPosition": [
+      0.0,
+      0.18,
+      -1.8199999
+    ],
+    "localScale": [
+      0.22,
+      0.16,
+      0.55
+    ],
+    "material": "SortingFrame"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "changedExistingFiles": [
+    "Assets\\_Project\\Scripts\\Sorting\\SortingStation.cs"
+  ],
+  "unchangedExistingFiles": 165,
+  "sceneUnchanged": true,
+  "newRuntimeFiles": [
+    "ConveyorBoxMotion.cs",
+    "ConveyorBoxMotion.cs.meta"
+  ]
+}

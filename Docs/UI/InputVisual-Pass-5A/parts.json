@@ -1,0 +1,211 @@
+{
+  "rootWorld": [
+    -3,
+    0,
+    3
+  ],
+  "rootLocal": [
+    -4.63,
+    0,
+    3
+  ],
+  "parentTransform": 1099423207,
+  "parts": [
+    {
+      "name": "LeftRim",
+      "localPosition": [
+        -1.4,
+        0.175,
+        0.0
+      ],
+      "size": [
+        0.16,
+        0.05,
+        1.72
+      ],
+      "material": "SortingFrame"
+    },
+    {
+      "name": "InputStripeA",
+      "localPosition": [
+        -0.65,
+        0.202,
+        -0.78
+      ],
+      "size": [
+        0.95,
+        0.004,
+        0.08
+      ],
+      "material": "SortingInput"
+    },
+    {
+      "name": "DeckA",
+      "localPosition": [
+        -0.65,
+        0.175,
+        0.0
+      ],
+      "size": [
+        1.24,
+        0.05,
+        1.72
+      ],
+      "material": "SortingBody"
+    },
+    {
+      "name": "RearStripeA",
+      "localPosition": [
+        -0.65,
+        0.202,
+        0.78
+      ],
+      "size": [
+        0.95,
+        0.004,
+        0.08
+      ],
+      "material": "SortingInput"
+    },
+    {
+      "name": "ForkPocketB",
+      "localPosition": [
+        0.65,
+        0.065,
+        -0.982
+      ],
+      "size": [
+        0.45,
+        0.065,
+        0.008
+      ],
+      "material": "SortingBelt"
+    },
+    {
+      "name": "PalletBase",
+      "localPosition": [
+        0.0,
+        0.075,
+        0.0
+      ],
+      "size": [
+        2.96,
+        0.15,
+        1.96
+      ],
+      "material": "SortingFrame"
+    },
+    {
+      "name": "InputStripeB",
+      "localPosition": [
+        0.65,
+        0.202,
+        -0.78
+      ],
+      "size": [
+        0.95,
+        0.004,
+        0.08
+      ],
+      "material": "SortingInput"
+    },
+    {
+      "name": "RearStripeB",
+      "localPosition": [
+        0.65,
+        0.202,
+        0.78
+      ],
+      "size": [
+        0.95,
+        0.004,
+        0.08
+      ],
+      "material": "SortingInput"
+    },
+    {
+      "name": "CenterSeam",
+      "localPosition": [
+        0.0,
+        0.17,
+        0.0
+      ],
+      "size": [
+        0.06,
+        0.04,
+        1.72
+      ],
+      "material": "SortingBelt"
+    },
+    {
+      "name": "RightRim",
+      "localPosition": [
+        1.4,
+        0.175,
+        0.0
+      ],
+      "size": [
+        0.16,
+        0.05,
+        1.72
+      ],
+      "material": "SortingFrame"
+    },
+    {
+      "name": "ForkPocketA",
+      "localPosition": [
+        -0.65,
+        0.065,
+        -0.982
+      ],
+      "size": [
+        0.45,
+        0.065,
+        0.008
+      ],
+      "material": "SortingBelt"
+    },
+    {
+      "name": "FrontRim",
+      "localPosition": [
+        0.0,
+        0.175,
+        -0.92
+      ],
+      "size": [
+        2.96,
+        0.05,
+        0.12
+      ],
+      "material": "SortingFrame"
+    },
+    {
+      "name": "DeckB",
+      "localPosition": [
+        0.65,
+        0.175,
+        0.0
+      ],
+      "size": [
+        1.24,
+        0.05,
+        1.72
+      ],
+      "material": "SortingBody"
+    },
+    {
+      "name": "BackRim",
+      "localPosition": [
+        0.0,
+        0.175,
+        0.92
+      ],
+      "size": [
+        2.96,
+        0.05,
+        0.12
+      ],
+      "material": "SortingFrame"
+    }
+  ]
+}

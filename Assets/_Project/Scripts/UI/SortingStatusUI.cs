@@ -36,12 +36,15 @@ public sealed class SortingStatusUI : MonoBehaviour
 
     private static void UpdateLabel(TMP_Text label, bool input, int count, int capacity)
     {
-        label.color = count >= capacity ? new Color(1f, 0.47f, 0.43f, 1f) :
-            input ? new Color(0.27f, 0.88f, 0.81f, 1f) : new Color(1f, 0.83f, 0.42f, 1f);
+        // Keep each queue's role color even when full; emphasize only the current count.
+        label.color = input ? new Color(0.27f, 0.88f, 0.81f, 1f) : new Color(1f, 0.83f, 0.42f, 1f);
         label.outlineColor = new Color(0.025f, 0.04f, 0.06f, 1f);
         label.outlineWidth = 0.18f;
-        label.SetText(input
-            ? "<size=65%>INPUT</size>\n<b>{0}</b> <size=70%><color=#DDE7F1>/ {1}</color></size>"
-            : "<size=65%>OUTPUT</size>\n<b>{0}</b> <size=70%><color=#DDE7F1>/ {1}</color></size>", count, capacity);
+        label.alignment = TextAlignmentOptions.Center;
+        string countColor = count >= capacity ? "#FF786E" : input ? "#45E0CF" : "#FFD46B";
+        string title = input ? "INPUT" : "OUTPUT";
+        label.SetText("<line-height=110%><size=55%><b>" + title + "</b></size>\n" +
+            "<size=110%><b><color=" + countColor + ">{0}</color></b></size> " +
+            "<size=55%><color=#DDE7F1>/ {1}</color></size></line-height>", count, capacity);
     }
 }

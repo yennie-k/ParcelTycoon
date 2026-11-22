@@ -1,0 +1,19 @@
+{
+  "protectedFiles": 165,
+  "unchanged": true,
+  "changedExistingSceneBlocks": [
+    1099423207,
+    1613651621
+  ],
+  "newSceneBlocks": 58,
+  "newPrimitiveCount": 14,
+  "allowedNewTypes": [
+    "GameObject",
+    "Transform",
+    "MeshRenderer",
+    "MeshFilter"
+  ],
+  "newColliderCount": 0,
+  "newRigidbodyCount": 0,
+  "newScripts": 0
+}

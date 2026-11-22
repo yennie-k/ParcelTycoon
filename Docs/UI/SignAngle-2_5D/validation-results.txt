@@ -1,0 +1,241 @@
+=== 원인 확인 ===
+ANGLE_CAMERA: edit; position=(0.00000, 12.00000, -10.00000); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: edit; InputCapacityText/SignBorder; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; InputCapacityText/SignFace; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; InputCapacityText/SignAccent; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: edit; OutputCapacityText/SignBorder; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; OutputCapacityText/SignFace; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; OutputCapacityText/SignAccent; rotation=(0.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: play-entry; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: play-entry; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: play-entry; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: play-first-update; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: play-first-update; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: empty; position=(0.00000, 12.99996, -9.50005); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: empty; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: empty; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-5; position=(0.00000, 12.99998, -9.50002); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-5; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-5; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-10; position=(0.00000, 12.99999, -9.50001); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-10-camera-left; position=(-2.41674, 13.00000, -7.08327); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_FOLLOW_LEFT_PASS: player delta=(-2.417, 0.000, 2.417); camera delta=(-2.417, 0.938, 2.886)
+ANGLE_CAMERA: full-10-camera-right; position=(2.78548, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_FOLLOW_RIGHT_PASS: player=(2.785, 1.000, 2.917); camera=(2.785, 13.000, -7.083)
+ANGLE_CAMERA: worker-delivery; position=(2.78549, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+ANGLE_CAMERA: player-nearby; position=(1.23270, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: player-nearby; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: output-worker-working; position=(1.23259, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(50.00001, 0.00000, 0.00000); localRotation=(50.00001, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=True
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignBorder; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignFace; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignAccent; rotation=(50.00001, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_OUTPUT_WORKER_PASS: actual WorkerAI working near output platform
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; both workers and moving player; both resolutions
+=== 고정 10도 최종 Play ===
+ANGLE_CAMERA: edit; position=(0.00000, 12.00000, -10.00000); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: edit; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: edit; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: edit; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: play-entry; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: play-entry; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: play-entry; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-entry; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: play-first-update; position=(0.00000, 12.06156, -9.96922); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: play-first-update; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: play-first-update; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CAMERA: empty; position=(0.00000, 12.99995, -9.50004); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: empty; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: empty; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: empty; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-5; position=(0.00000, 12.99998, -9.50001); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-5; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-5; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-5; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-10; position=(0.00000, 12.99999, -9.50001); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: full-10-camera-left; position=(-2.41675, 13.00000, -7.08327); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-left; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_FOLLOW_LEFT_PASS: player delta=(-2.417, 0.000, 2.417); camera delta=(-2.417, 0.938, 2.886)
+ANGLE_CAMERA: full-10-camera-right; position=(2.86313, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: full-10-camera-right; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_FOLLOW_RIGHT_PASS: player=(2.863, 1.000, 2.917); camera=(2.863, 13.000, -7.083)
+ANGLE_CAMERA: worker-delivery; position=(2.86314, 13.00000, -7.08325); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: worker-delivery; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+ANGLE_CAMERA: player-nearby; position=(1.31038, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: player-nearby; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: player-nearby; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_CAMERA: output-worker-working; position=(1.31023, 13.00000, -7.08324); rotation=(50.00001, 0.00000, 0.00000)
+ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; InputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignBorder; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignFace; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+ANGLE_CHILD: output-worker-working; OutputCapacityText/SignAccent; rotation=(10.00000, 0.00000, 0.00000); localRotation=(0.00000, 0.00000, 0.00000)
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_OUTPUT_WORKER_PASS: actual WorkerAI working near output platform
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; both workers and moving player; both resolutions
+=== 최종 회귀 ===
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+SORTING_PAD_VIEW_PASS: before=(0.53304, 0.54355, 16.21873); after=(0.50042, 0.58583, 16.94329); delta=(-0.03262, 0.04227, 0.72456)
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.

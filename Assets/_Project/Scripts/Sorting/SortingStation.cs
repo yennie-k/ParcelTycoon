@@ -42,6 +42,27 @@ public class SortingStation : MonoBehaviour
     private ParcelBox currentBox;
 
     private Coroutine sortingCoroutine;
+    private ConveyorBoxMotion sortingMotion;
+
+    private void OnDisable()
+    {
+        // Unity stops coroutines on GameObject deactivation (but not enabled=false).
+        // Keep the existing cargo and elapsed motion so reactivation can resume it.
+        if (!gameObject.activeInHierarchy && sortingCoroutine != null)
+        {
+            StopCoroutine(sortingCoroutine);
+            sortingCoroutine = null;
+        }
+    }
+
+    private void OnEnable()
+    {
+        if (currentBox != null)
+        {
+            if (sortingCoroutine != null) StopCoroutine(sortingCoroutine);
+            sortingCoroutine = StartCoroutine(SortCurrentBox());
+        }
+    }
 
     public bool IsBusy => currentBox != null;
     public int InputCount => inputBoxes.Count;
@@ -214,12 +235,19 @@ public class SortingStation : MonoBehaviour
 
     private IEnumerator SortCurrentBox()
     {
-        yield return new WaitForSeconds(
-            sortingTime
-        );
+        if (currentBox == null) yield break;
+        if (sortingMotion == null || sortingMotion.Box != currentBox)
+            sortingMotion = new ConveyorBoxMotion(currentBox, sortingPoint, sortingTime);
+        ParcelBox sortingBox = currentBox;
+        yield return sortingMotion;
+
+        // A destroyed parcel may let Update start the next one before this yield resumes.
+        // Never complete or clear that newer parcel from the previous coroutine.
+        if (currentBox != sortingBox) yield break;
 
         if (currentBox == null)
         {
+            sortingMotion = null;
             sortingCoroutine = null;
             yield break;
         }
@@ -244,6 +272,7 @@ public class SortingStation : MonoBehaviour
         );
 
         currentBox = null;
+        sortingMotion = null;
         sortingCoroutine = null;
     }
 

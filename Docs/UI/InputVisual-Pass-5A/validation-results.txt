@@ -1,0 +1,33 @@
+=== build-elevated ===
+INPUT_BUILD_PASS: 14 cubes; unit world scale; top Y=.2; shared materials; zero physics
+=== before ===
+INPUT_STATE_PASS: 0 boxes; capacity=5
+INPUT_STATE_PASS: 1 boxes; capacity=5
+INPUT_STATE_PASS: 5 boxes; capacity=5
+INPUT_STATE_PASS: 10 boxes; capacity=10
+INPUT_PLAYER_PASS: real SortingZone physics trigger / transfer coroutine
+INPUT_WORKER_PASS: real AI pickup, approach, trigger delivery; position=(-4.61, 1.00, 1.54)
+INPUT_SORT_PASS: actual coroutine input=8 output=1
+=== after ===
+INPUT_STATE_PASS: 0 boxes; capacity=5
+INPUT_STATE_PASS: 1 boxes; capacity=5
+INPUT_STATE_PASS: 5 boxes; capacity=5
+INPUT_STATE_PASS: 10 boxes; capacity=10
+INPUT_PLAYER_PASS: real SortingZone physics trigger / transfer coroutine
+INPUT_WORKER_PASS: real AI pickup, approach, trigger delivery; position=(-4.63, 1.00, 1.53)
+INPUT_SORT_PASS: actual coroutine input=8 output=1
+=== regression ===
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+SORTING_PAD_VIEW_PASS: before=(0.53304, 0.54355, 16.21873); after=(0.50042, 0.58583, 16.94329); delta=(-0.03262, 0.04227, 0.72456)
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.

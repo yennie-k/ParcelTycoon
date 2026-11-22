@@ -1,0 +1,22 @@
+[
+  {
+    "level": 1,
+    "configured": 2.0,
+    "actual": 2.0002
+  },
+  {
+    "level": 2,
+    "configured": 1.6,
+    "actual": 1.6003
+  },
+  {
+    "level": 3,
+    "configured": 1.2,
+    "actual": 1.2002
+  },
+  {
+    "level": 4,
+    "configured": 0.8,
+    "actual": 0.8002
+  }
+]

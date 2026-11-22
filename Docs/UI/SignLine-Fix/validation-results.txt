@@ -1,0 +1,68 @@
+=== baseline ===
+ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_OUTPUT_WORKER_PASS: actual WorkerAI working near output platform
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; both workers and moving player; both resolutions
+=== after ===
+ANGLE_SIGN: edit; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: edit; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-entry; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-entry; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-first-update; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: play-first-update; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: empty; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: empty; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-5; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-5; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10-camera-left; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10-camera-left; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: full-10-camera-right; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: full-10-camera-right; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: worker-delivery; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: worker-delivery; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+LABEL_WORKER_PASS: real AI pickup/approach/trigger delivery
+ANGLE_SIGN: player-nearby; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: player-nearby; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+ANGLE_SIGN: output-worker-working; InputCapacityText; position=(-3.00000, 0.65000, 1.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+ANGLE_SIGN: output-worker-working; OutputCapacityText; position=(3.50000, 0.65000, 2.70000); worldRotation=(10.00000, 0.00000, 0.00000); localRotation=(10.00000, 0.00000, 0.00000); scale=(0.550, 0.550, 0.550); billboard=False
+FACILITY_GEOMETRY_PASS: output stack/contact; sign and platform vs input/output boxes; zero physics
+FACILITY_OUTPUT_WORKER_PASS: actual WorkerAI working near output platform
+LABEL_PLAY_PASS: empty/full5/full10; actual CameraFollow left/right; both workers and moving player; both resolutions
