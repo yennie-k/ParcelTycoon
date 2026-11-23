@@ -1,0 +1,10 @@
+{
+  "compared": 902,
+  "changed": [
+    "Assets\\_Project\\Scenes\\MainScene.unity",
+    "Assets\\_Project\\Scripts\\Player\\PlayerCarryVisual.cs"
+  ],
+  "missing": [],
+  "diffCheck": "PASS",
+  "indexEmpty": true
+}

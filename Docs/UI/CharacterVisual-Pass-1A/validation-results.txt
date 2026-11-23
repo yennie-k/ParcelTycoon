@@ -1,0 +1,62 @@
+=== baseline-final ===
+CHARACTER_KEY_DIAGNOSTIC: S; delta=(0.00, 0.00, -2.15); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=S; position=(0.0000, 1.0000, -7.1482); rotation=(0.000, 180.000, 0.000); camera=(0.000, 13.000, -17.143)
+CHARACTER_KEY_DIAGNOSTIC: A; delta=(-1.86, 0.00, 0.00); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=A; position=(-1.8553, 1.0000, -7.1482); rotation=(0.000, 270.000, 0.000); camera=(-1.849, 13.000, -17.148)
+CHARACTER_KEY_DIAGNOSTIC: UpArrow; delta=(0.00, 0.00, 1.86); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=UpArrow; position=(-1.8553, 1.0000, -5.2929); rotation=(0.000, 0.000, 0.000); camera=(-1.855, 13.000, -15.299)
+CHARACTER_KEY_DIAGNOSTIC: RightArrow; delta=(1.86, 0.00, 0.00); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=RightArrow; position=(0.0000, 1.0000, -5.2929); rotation=(0.000, 90.000, 0.000); camera=(-0.007, 13.000, -15.293)
+CHARACTER_CARRY_PASS: level=1; count=3; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_CARRY_PASS: level=2; count=4; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_CARRY_PASS: level=3; count=5; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_INPUT_PASS: actual trigger delivery
+CHARACTER_DELIVERY_PASS: actual trigger +100
+CHARACTER_PLAY_PASS: rest, WASD/arrows input path, turns, 3/4/5 cargo, trigger input/delivery, camera follow
+=== build ===
+CHARACTER_BUILD_PASS: 12 primitives, zero physics, existing parent/carry/scale retained
+=== final ===
+CHARACTER_BOUNDS: new=Center: (0.0000, 0.9850, 0.5600), Extents: (0.5100, 0.9850, 0.3800); old capsule=Center: (0.0000, 1.0000, 0.5000), Extents: (0.5000, 1.0000, 0.5000); carry local=(0.0000, 1.8000, -0.8000)
+CHARACTER_KEY_DIAGNOSTIC: S; delta=(0.00, 0.00, -2.15); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=S; position=(0.0000, 1.0000, -7.1482); rotation=(0.000, 180.000, 0.000); camera=(0.000, 13.000, -17.143)
+CHARACTER_KEY_DIAGNOSTIC: A; delta=(-1.86, 0.00, 0.00); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=A; position=(-1.8553, 1.0000, -7.1482); rotation=(0.000, 270.000, 0.000); camera=(-1.849, 13.000, -17.148)
+CHARACTER_KEY_DIAGNOSTIC: UpArrow; delta=(0.00, 0.00, 1.86); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=UpArrow; position=(-1.8553, 1.0000, -5.2929); rotation=(0.000, 0.000, 0.000); camera=(-1.855, 13.000, -15.298)
+CHARACTER_KEY_DIAGNOSTIC: RightArrow; delta=(1.86, 0.00, 0.00); input=(0.00, 0.00)
+CHARACTER_MOVE_PASS: key=RightArrow; position=(0.0000, 1.0000, -5.2929); rotation=(0.000, 90.000, 0.000); camera=(-0.007, 13.000, -15.293)
+CHARACTER_CARRY_PASS: level=1; count=3; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_CARRY_PASS: level=2; count=4; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_CARRY_PASS: level=3; count=5; actual pickup + spacing/parent; zero body volume overlap
+CHARACTER_INPUT_PASS: actual trigger delivery
+CHARACTER_DELIVERY_PASS: actual trigger +100
+CHARACTER_PLAY_PASS: rest, WASD/arrows input path, turns, 3/4/5 cargo, trigger input/delivery, camera follow
+=== regression ===
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+SORTING_PAD_VIEW_PASS: before=(0.53304, 0.54355, 16.21873); after=(0.50042, 0.58583, 16.94329); delta=(-0.03262, 0.04227, 0.72456)
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.
+=== conveyor-regression ===
+      Exception occured while accepting client connection: System.IO.IOException: 파이프가 닫히는 중입니다.
+CONVEYOR_LEVEL_PASS: level=1; configured=2.0000; actual=2.0003; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=2; configured=1.6000; actual=1.6002; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=3; configured=1.2000; actual=1.2007; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=4; configured=0.8000; actual=0.8002; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_UPGRADE_PASS: in-flight 2.0; next 1.6
+CONVEYOR_PAUSE_PASS
+CONVEYOR_REACTIVATE_PASS
+CONVEYOR_CARGO_INACTIVE_PASS
+CONVEYOR_QUEUE_FULL_PASS: five continuous; sixth waits; pickup resumes; no duplicate/missing
+CONVEYOR_DESTROY_NEXT_PASS: destroyed parcel cannot complete newer parcel
+CONVEYOR_CONCURRENT_PASS: actual animated sorting, player trigger delivery, both workers moving; input worker capacity 3
+CONVEYOR_PLAY_PASS: all levels, timing, upgrade snapshot, pause, reactivation, queues/full, destruction and capture

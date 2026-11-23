@@ -1,0 +1,3 @@
+PAUSE_RESUME_PASS
+CONCURRENT_PASS: floor3+output10 -> player5+delivered8; no duplicated ownership, no output penetration
+APPROACH_SPEED_PASS

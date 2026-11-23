@@ -103,23 +103,7 @@ public class SortingZone : MonoBehaviour
                 continue;
             }
 
-            ParcelBox box =
-                playerCarry.TakeUnsortedBox();
-
-            if (box == null)
-            {
-                break;
-            }
-
-            bool added =
-                sortingStation.TryAddInputBox(
-                    box
-                );
-
-            if (!added)
-            {
-                break;
-            }
+            if (Time.time >= nextPlayerTransferTime && !TryTransferPlayerBox(playerCarry)) break;
 
             yield return new WaitForSeconds(
                 transferInterval
@@ -127,6 +111,17 @@ public class SortingZone : MonoBehaviour
         }
 
         playerTransferCoroutine = null;
+    }
+
+    private float nextPlayerTransferTime;
+    public bool TryTransferPlayerBox(PlayerCarry player)
+    {
+        if (Time.timeScale <= 0f || player == null || sortingStation == null ||
+            !sortingStation.CanAcceptInput || Time.time < nextPlayerTransferTime) return false;
+        var box = player.TakeUnsortedBox();
+        if (box == null || !sortingStation.TryAddInputBox(box)) return false;
+        nextPlayerTransferTime = Time.time + transferInterval;
+        return true;
     }
 
     // 직원은 현재 상자 하나만 들고 있으므로

@@ -1,0 +1,58 @@
+SPEED level=1 actor=InputWorkerAI measured=3.00000 expected=3.00
+SPEED level=1 actor=InputWorkerBaselineAI measured=3.00001 expected=3.00
+SPEED level=1 actor=WorkerAI measured=3.00000 expected=3.00
+SPEED level=1 actor=WorkerBaselineAI measured=3.00000 expected=3.00
+SPEED level=2 actor=InputWorkerAI measured=3.75000 expected=3.75
+SPEED level=2 actor=InputWorkerBaselineAI measured=3.75000 expected=3.75
+SPEED level=2 actor=WorkerAI measured=3.75000 expected=3.75
+SPEED level=2 actor=WorkerBaselineAI measured=3.75000 expected=3.75
+SPEED level=3 actor=InputWorkerAI measured=4.50000 expected=4.50
+SPEED level=3 actor=InputWorkerBaselineAI measured=4.50000 expected=4.50
+SPEED level=3 actor=WorkerAI measured=4.50000 expected=4.50
+SPEED level=3 actor=WorkerBaselineAI measured=4.50000 expected=4.50
+SPEED level=4 actor=InputWorkerAI measured=5.25000 expected=5.25
+SPEED level=4 actor=InputWorkerBaselineAI measured=5.25000 expected=5.25
+SPEED level=4 actor=WorkerAI measured=5.25000 expected=5.25
+SPEED level=4 actor=WorkerBaselineAI measured=5.25001 expected=5.25
+WALK_DISABLED_SPEED=3
+PICKUP mode=baseline n=1 time=21.0425 count=1
+FLOW mode=baseline n=1 seconds=4.6569 firstToDepart=1.5067 maxPlatformPenetration=0.1901
+PICKUP mode=current n=1 time=25.81867 count=1
+FLOW mode=current n=1 seconds=4.3949 firstToDepart=1.5067 maxPlatformPenetration=0.0000
+PICKUP mode=baseline n=5 time=30.39281 count=1
+PICKUP mode=baseline n=5 time=30.69312 count=2
+PICKUP mode=baseline n=5 time=30.99323 count=3
+PICKUP mode=baseline n=5 time=34.76908 count=1
+PICKUP mode=baseline n=5 time=35.06941 count=2
+FLOW mode=baseline n=5 seconds=9.1961 firstToDepart=-1.0000 maxPlatformPenetration=0.2540
+PICKUP mode=current n=5 time=40.10367 count=1
+PICKUP mode=current n=5 time=40.404 count=2
+PICKUP mode=current n=5 time=40.70423 count=3
+PICKUP mode=current n=5 time=43.88683 count=1
+PICKUP mode=current n=5 time=44.18694 count=2
+FLOW mode=current n=5 seconds=8.1935 firstToDepart=-1.0000 maxPlatformPenetration=0.0000
+GOAL first=(5.04, 1.00, 4.00)
+GOAL second=(5.04, 1.00, 5.50)
+PICKUP mode=baseline n=10 time=48.66551 count=1
+PICKUP mode=baseline n=10 time=48.96562 count=2
+PICKUP mode=baseline n=10 time=49.26579 count=3
+PICKUP mode=baseline n=10 time=52.97133 count=1
+PICKUP mode=baseline n=10 time=53.27134 count=2
+PICKUP mode=baseline n=10 time=53.57141 count=3
+PICKUP mode=baseline n=10 time=57.26206 count=1
+PICKUP mode=baseline n=10 time=57.56208 count=2
+PICKUP mode=baseline n=10 time=57.86212 count=3
+PICKUP mode=baseline n=10 time=61.63787 count=1
+FLOW mode=baseline n=10 seconds=17.4930 firstToDepart=-1.0000 maxPlatformPenetration=0.2540
+PICKUP mode=current n=10 time=66.27946 count=1
+PICKUP mode=current n=10 time=66.57983 count=2
+PICKUP mode=current n=10 time=66.87987 count=3
+PICKUP mode=current n=10 time=69.9789 count=1
+PICKUP mode=current n=10 time=70.27911 count=2
+PICKUP mode=current n=10 time=70.77059 count=3
+PICKUP mode=current n=10 time=73.94951 count=1
+PICKUP mode=current n=10 time=74.24993 count=2
+PICKUP mode=current n=10 time=74.55019 count=3
+PICKUP mode=current n=10 time=77.73319 count=1
+FLOW mode=current n=10 seconds=15.8434 firstToDepart=-1.0000 maxPlatformPenetration=0.0000
+APPROACH_SPEED_PASS

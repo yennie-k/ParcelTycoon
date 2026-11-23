@@ -1,0 +1,41 @@
+{
+  "compared": 1196,
+  "modifiedExistingFiles": [
+    "Assets\\_Project\\Scenes\\MainScene.unity"
+  ],
+  "missing": [],
+  "existingSceneBlocksChanged": [
+    "9223372036854775807"
+  ],
+  "newSceneBlocks": [
+    "1172393115",
+    "1172393116",
+    "1992055379",
+    "1306813051",
+    "308692925",
+    "1839180783",
+    "910536621",
+    "36598468",
+    "1839180784",
+    "308692924",
+    "1306813050",
+    "308692923",
+    "910536622",
+    "36598470",
+    "1306813049",
+    "1172393114",
+    "1992055380",
+    "36598469",
+    "1992055381",
+    "36598467",
+    "1839180782"
+  ],
+  "newRuntimeFiles": [
+    "Assets/_Project/Scripts/Parcel/OutputPickupAccess.cs",
+    "Assets/_Project/Scripts/Parcel/OutputPickupAccess.cs.meta"
+  ],
+  "branch": "codex/ui-visual-pass-1",
+  "HEAD": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "diffCheck": "PASS",
+  "indexEmpty": true
+}

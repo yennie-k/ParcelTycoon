@@ -1,0 +1,10 @@
+{
+  "unchangedProtectedFiles": 676,
+  "changedExistingFiles": [
+    "Assets\\_Project\\Prefabs\\WorkerVisual.prefab",
+    "Assets\\_Project\\Scenes\\MainScene.unity"
+  ],
+  "oldUntrackedValidationPreserved": true,
+  "rootPhysicsAndCarryUnchanged": true,
+  "newVisualPivotsPerActor": 4
+}

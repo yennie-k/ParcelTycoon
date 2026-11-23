@@ -1,0 +1,43 @@
+{
+  "comparedFiles": 1075,
+  "changed": [
+    "Assets\\_Project\\Scenes\\MainScene.unity",
+    "Assets\\_Project\\Scripts\\Parcel\\ParcelBox.cs",
+    "ProjectSettings\\TagManager.asset"
+  ],
+  "missing": [],
+  "modifiedExistingSceneBlocks": [
+    "662034450",
+    "662034454",
+    "9223372036854775807"
+  ],
+  "newSceneBlocks": [
+    "627095878",
+    "192261195",
+    "442772456",
+    "368745761",
+    "192261197",
+    "1689398111",
+    "192261196",
+    "518034032",
+    "368745762",
+    "627095880",
+    "1107543160",
+    "368745763",
+    "1689398112",
+    "1483361723",
+    "1689398110",
+    "518034030",
+    "1107543159",
+    "627095879",
+    "518034031",
+    "1107543161",
+    "1483361724",
+    "442772455",
+    "1483361725"
+  ],
+  "branch": "codex/ui-visual-pass-1",
+  "HEAD": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "indexEmpty": true,
+  "diffCheck": "PASS"
+}

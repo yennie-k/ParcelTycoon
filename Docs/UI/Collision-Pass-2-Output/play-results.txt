@@ -1,0 +1,35 @@
+SOLID PlatformBody Center: (3.50, 0.13, 4.75), Extents: (0.85, 0.13, 1.55)
+SOLID SignStem Center: (3.50, 0.36, 2.81), Extents: (0.08, 0.21, 0.06)
+SOLID SignBracket Center: (3.50, 0.18, 2.93), Extents: (0.11, 0.08, 0.28)
+SOLID SignBorder Center: (3.50, 0.63, 2.79), Extents: (0.99, 0.77, 0.18)
+SOLID SignFace Center: (3.50, 0.64, 2.73), Extents: (0.94, 0.71, 0.14)
+SOLID SignAccent Center: (3.50, 1.30, 2.83), Extents: (0.84, 0.02, 0.01)
+BEFORE (3.50, 1.00, 6.36)
+BLOCK front (3.50, 1.00, 2.19)
+BLOCK left (2.21, 1.00, 4.75)
+BLOCK right (4.79, 1.00, 4.75)
+BLOCK back (3.50, 1.00, 6.74)
+PICKUP_TIME 7.880192 count=1
+PICKUP count=1 carried=1 stationOutput=0
+PICKUP_TIME 12.12026 count=1
+PICKUP_TIME 12.44017 count=2
+PICKUP_TIME 12.94006 count=3
+PICKUP_TIME 13.26006 count=4
+PICKUP_TIME 16.12025 count=5
+PICKUP count=5 carried=5 stationOutput=0
+PICKUP_TIME 16.98035 count=1
+PICKUP_TIME 17.28046 count=2
+PICKUP_TIME 17.78008 count=3
+PICKUP_TIME 18.08014 count=4
+PICKUP_TIME 18.38031 count=5
+PICKUP count=10 carried=5 stationOutput=5
+NORMAL_TRIGGER_PASS
+PICKUP_TIME 22.16033 count=1
+OVERLAP_TRIGGER_CONTACT_PASS
+FAR_EMPTY_PASS
+PAUSE_PASS
+CORNER_PASS start=(4.20, 1.00, 2.19) escapeDistance=1.757974 idleYawDelta<.05
+CORNER_PASS start=(2.66, 1.00, 2.19) escapeDistance=1.659806 idleYawDelta<.05
+OUTPUT_CORNER_PASS
+OUTPUT_AUDIT_DONE
+COLLISION_PLAY_PASS

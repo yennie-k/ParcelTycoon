@@ -1,0 +1,16 @@
+STRUCTURE_PASS: player only pose; carry local (0,1.25,.85); visual physics zero
+EMPTY_WALK_PASS armPeak=12.00 legPeak=22.00
+PICKUP_POSE_PASS measured=0.2018s both arms=-155deg; collider disabled; local +Z front
+CAPACITY_1_PASS legPeak=22.00; stack spacing1.05; original boxes; fixed support arms
+CAPACITY_3_PASS legPeak=22.00; stack spacing1.05; original boxes; fixed support arms
+CAPACITY_4_PASS legPeak=22.00; stack spacing1.05; original boxes; fixed support arms
+CAPACITY_5_PASS legPeak=22.00; stack spacing1.05; original boxes; fixed support arms
+DIRECTIONS_PASS: four directions through original FixedUpdate rotation; cargo follows local +Z, world spacing maintained
+GEOMETRY_PASS: head/helmet/body/legs do not intersect boxes; raised box floor1.75; head/helmet bounds clear; hands intentionally support rear lower edge
+PAUSE_PASS: walk and carry pose frozen at timeScale0, resume retained
+APPROACH_ACTUAL: expected=(-3.00, 1.00, 1.00) rb=(-3.00, 1.00, 1.00) transform=(-3.00, 1.00, 1.00) camera=(-3.00, 13.00, -9.00)
+APPROACH_ACTUAL: expected=(3.50, 1.00, 2.00) rb=(3.50, 1.00, 2.00) transform=(3.50, 1.00, 2.00) camera=(3.50, 13.00, -8.00)
+APPROACH_PASS: input/output front approach, first box minY1.75 > sign top1.408; low platforms clear
+INPUT_UNLOAD_PASS: actual physics enters original SortingZone, transfers5 at .3s; pose returned empty
+DELIVERY_PASS: actual physics enters DeliveryZone, sorted3 removed; reward+300; empty arms restored
+CARRY_PLAY_PASS

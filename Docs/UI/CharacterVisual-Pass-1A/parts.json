@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Coveralls",
+    "localPosition": [
+      0.0,
+      -0.12,
+      0.0
+    ],
+    "localScale": [
+      0.7,
+      0.34,
+      0.46
+    ],
+    "material": "Player_Mat"
+  },
+  {
+    "name": "BootR",
+    "localPosition": [
+      0.2,
+      -0.88,
+      0.06
+    ],
+    "localScale": [
+      0.3,
+      0.24,
+      0.5
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "ArmL",
+    "localPosition": [
+      -0.42,
+      -0.15,
+      0.03
+    ],
+    "localScale": [
+      0.18,
+      0.26,
+      0.2
+    ],
+    "material": "Player_Mat"
+  },
+  {
+    "name": "CharacterVisualRoot",
+    "localPosition": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "localScale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "material": null
+  },
+  {
+    "name": "Head",
+    "localPosition": [
+      0.0,
+      0.51,
+      0.025
+    ],
+    "localScale": [
+      0.62,
+      0.62,
+      0.56
+    ],
+    "material": "WorkerSkin"
+  },
+  {
+    "name": "EyeR",
+    "localPosition": [
+      0.12,
+      0.53,
+      0.302
+    ],
+    "localScale": [
+      0.065,
+      0.085,
+      0.035
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "ArmR",
+    "localPosition": [
+      0.42,
+      -0.15,
+      0.03
+    ],
+    "localScale": [
+      0.18,
+      0.26,
+      0.2
+    ],
+    "material": "Player_Mat"
+  },
+  {
+    "name": "HelmetBrim",
+    "localPosition": [
+      0.0,
+      0.68,
+      0.06
+    ],
+    "localScale": [
+      0.78,
+      0.025,
+      0.76
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "EyeL",
+    "localPosition": [
+      -0.12,
+      0.53,
+      0.302
+    ],
+    "localScale": [
+      0.065,
+      0.085,
+      0.035
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "LegR",
+    "localPosition": [
+      0.18,
+      -0.6,
+      0.0
+    ],
+    "localScale": [
+      0.24,
+      0.38,
+      0.28
+    ],
+    "material": "SortingFrame"
+  },
+  {
+    "name": "BootL",
+    "localPosition": [
+      -0.2,
+      -0.88,
+      0.06
+    ],
+    "localScale": [
+      0.3,
+      0.24,
+      0.5
+    ],
+    "material": "SortingBelt"
+  },
+  {
+    "name": "HelmetDome",
+    "localPosition": [
+      0.0,
+      0.78,
+      0.015
+    ],
+    "localScale": [
+      0.7,
+      0.38,
+      0.64
+    ],
+    "material": "SortingOutput"
+  },
+  {
+    "name": "LegL",
+    "localPosition": [
+      -0.18,
+      -0.6,
+      0.0
+    ],
+    "localScale": [
+      0.24,
+      0.38,
+      0.28
+    ],
+    "material": "SortingFrame"
+  }
+]

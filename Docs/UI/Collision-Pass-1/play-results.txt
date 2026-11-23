@@ -1,0 +1,18 @@
+SOLID PlatformBody bounds=Center: (-3.00, 0.10, 3.00), Extents: (1.48, 0.10, 0.98) localSize=(2.96, 0.20, 1.97)
+SOLID SignFace bounds=Center: (-3.00, 0.64, 1.73), Extents: (0.94, 0.71, 0.14) localSize=(1.88, 1.44, 0.02)
+SOLID SignStem bounds=Center: (-3.00, 0.36, 1.81), Extents: (0.08, 0.21, 0.06) localSize=(0.16, 0.42, 0.12)
+SOLID SignBracket bounds=Center: (-3.00, 0.18, 1.93), Extents: (0.11, 0.08, 0.28) localSize=(0.22, 0.16, 0.55)
+SOLID SignAccent bounds=Center: (-3.00, 1.30, 1.83), Extents: (0.84, 0.02, 0.01) localSize=(1.68, 0.04, 0.01)
+SOLID SignBorder bounds=Center: (-3.00, 0.63, 1.79), Extents: (0.99, 0.77, 0.18) localSize=(1.98, 1.54, 0.09)
+BEFORE input center=(-3.00, 1.00, 4.11)
+BLOCK front (-3.00, 1.00, 1.19)
+BLOCK side (-4.81, 1.08, 3.01)
+BLOCK back (-2.99, 1.08, 4.31)
+BOX_FRONT_BLOCK (0.00, 1.00, -4.98)
+PICKUP_PASS
+STACK_STATE_PASS 5
+STACK_STATE_PASS 10
+CORNER_ESCAPE_PASS
+FRONT_HANDOFF count=0 player=(-4.90, 1.00, 2.70) input=5
+PAUSE_PASS
+COLLISION_PLAY_PASS

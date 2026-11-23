@@ -1,0 +1,28 @@
+{
+  "comparedFiles": 1260,
+  "changedExistingFiles": [
+    "Assets\\_Project\\Scenes\\MainScene.unity",
+    "Assets\\_Project\\Scripts\\Parcel\\OutputPickupAccess.cs",
+    "Assets\\_Project\\Scripts\\Sorting\\SortingZone.cs"
+  ],
+  "missingExistingFiles": [],
+  "modifiedSceneBlocks": [
+    "442772455",
+    "36598470"
+  ],
+  "newSceneBlocks": [
+    "442772457"
+  ],
+  "employeeFilesAndSceneRestored": true,
+  "employeeCandidateAbsentFromAssets": true,
+  "newRuntimeFiles": [
+    "Assets/_Project/Scripts/Sorting/InputPlayerAccess.cs",
+    "Assets/_Project/Scripts/Sorting/InputPlayerAccess.cs.meta"
+  ],
+  "branch": "codex/ui-visual-pass-1",
+  "HEAD": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "diffCheck": "PASS",
+  "indexEmpty": true,
+  "stage1": "complete",
+  "stage2": "rejected and removed per safety condition"
+}

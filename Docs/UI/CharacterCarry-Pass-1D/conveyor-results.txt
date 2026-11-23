@@ -1,0 +1,12 @@
+CONVEYOR_LEVEL_PASS: level=1; configured=2.0000; actual=2.0002; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=2; configured=1.6000; actual=1.6003; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=3; configured=1.2000; actual=1.2002; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_LEVEL_PASS: level=4; configured=0.8000; actual=0.8005; distance=1.1; material=ParcelBox_Sorted_Mat
+CONVEYOR_UPGRADE_PASS: in-flight 2.0; next 1.6
+CONVEYOR_PAUSE_PASS
+CONVEYOR_REACTIVATE_PASS
+CONVEYOR_CARGO_INACTIVE_PASS
+CONVEYOR_QUEUE_FULL_PASS: five continuous; sixth waits; pickup resumes; no duplicate/missing
+CONVEYOR_DESTROY_NEXT_PASS: destroyed parcel cannot complete newer parcel
+CONVEYOR_CONCURRENT_PASS: actual animated sorting, player trigger delivery, both workers moving; input worker capacity 3
+CONVEYOR_PLAY_PASS: all levels, timing, upgrade snapshot, pause, reactivation, queues/full, destruction and capture

@@ -162,6 +162,10 @@ public class WorkerAI : MonoBehaviour
                 continue;
             }
 
+            var approach = GetComponent<OutputWorkerApproach>();
+            if (approach != null && approach.TryGetGoal(box, out Vector3 goal) &&
+                !approach.CanReachBox(box, goal)) continue;
+
             float distance =
                 Vector3.Distance(
                     transform.position,
@@ -197,6 +201,21 @@ public class WorkerAI : MonoBehaviour
         {
             targetBox = null;
             currentState = WorkerState.SearchingBox;
+            return;
+        }
+
+        var approach = GetComponent<OutputWorkerApproach>();
+        if (approach != null && approach.TryGetGoal(targetBox, out Vector3 goal))
+        {
+            if (Time.deltaTime <= 0f) return;
+            if (!approach.CanReachBox(targetBox, goal))
+            {
+                targetBox = null;
+                currentState = WorkerState.SearchingBox;
+                return;
+            }
+            MoveTowards(goal);
+            if (approach.CanPickUp(targetBox, goal)) PickUpBox();
             return;
         }
 

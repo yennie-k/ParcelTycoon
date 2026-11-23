@@ -13,10 +13,12 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody playerRigidbody;
     private Vector2 moveInput;
+    private Vector3 previousPhysicsPosition;
 
     private void Awake()
     {
         playerRigidbody = GetComponent<Rigidbody>();
+        previousPhysicsPosition = playerRigidbody.position;
     }
 
     private void Update()
@@ -42,6 +44,15 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        Vector3 displacement = playerRigidbody.position - previousPhysicsPosition;
+        previousPhysicsPosition = playerRigidbody.position;
+        displacement.y = 0f;
+
+        // Yaw is owned by movement, not residual contact torque. Keep physics settings intact.
+        Vector3 angularVelocity = playerRigidbody.angularVelocity;
+        angularVelocity.y = 0f;
+        playerRigidbody.angularVelocity = angularVelocity;
+
         Vector3 moveDirection = new Vector3(
             moveInput.x,
             0f,
@@ -56,7 +67,8 @@ public class PlayerMovement : MonoBehaviour
             moveDirection.z * moveSpeed
         );
 
-        if (moveDirection.sqrMagnitude > 0.001f)
+        if (moveDirection.sqrMagnitude > 0.001f &&
+            displacement.sqrMagnitude > Mathf.Pow(0.02f * Time.fixedDeltaTime, 2f))
         {
             Quaternion targetRotation =
                 Quaternion.LookRotation(moveDirection, Vector3.up);

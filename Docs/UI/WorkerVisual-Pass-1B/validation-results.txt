@@ -1,0 +1,55 @@
+=== baseline-complete ===
+WORKER_PLAY_STATE: ExitingEditMode; scene=Assets/_Project/Scenes/MainScene.unity
+WORKER_PLAY_STATE: EnteredPlayMode; scene=Assets/_Project/Scenes/MainScene.unity
+WORKER_START_DIAG: save=GameManager (SaveManager); found=1
+WORKER_HIRE_PASS: secondInbound; actual payment=300
+WORKER_HIRE_PASS: deliveryWorker; actual payment=500
+WORKER_HIRE_PASS: inputWorker; actual payment=1000
+WORKER_CARGO_PASS: InputWorker; 1; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 1; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=1; input delivered=1; output reward=100
+WORKER_CARGO_PASS: InputWorker; 2; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 2; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=2; input delivered=2; output reward=200
+WORKER_CARGO_PASS: InputWorker; 3; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 3; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=3; input delivered=3; output reward=300
+WORKER_CONCURRENT_PASS: real station animation and both AI; existing player movement and camera follow
+WORKER_VISUAL_PLAY_PASS: hire, automatic pickup/transfer/delivery 1/2/3, geometry/material, concurrent workers/player/camera
+=== build ===
+WORKER_VISUAL_BUILD_PASS: shared 12-primitive prefab; suit/arms material overrides; no new physics or scripts
+=== after ===
+WORKER_PLAY_STATE: ExitingEditMode; scene=Assets/_Project/Scenes/MainScene.unity
+WORKER_PLAY_STATE: EnteredPlayMode; scene=Assets/_Project/Scenes/MainScene.unity
+WORKER_START_DIAG: save=GameManager (SaveManager); found=1
+WORKER_HIRE_PASS: secondInbound; actual payment=300
+WORKER_HIRE_PASS: deliveryWorker; actual payment=500
+WORKER_HIRE_PASS: inputWorker; actual payment=1000
+WORKER_VISUAL_STRUCTURE_PASS: InputWorker; 12 matching player parts; suit=InputWorker_Mat; no physics
+WORKER_VISUAL_STRUCTURE_PASS: DeliveryWorker; 12 matching player parts; suit=DeliveryWorker_Mat; no physics
+WORKER_CARGO_PASS: InputWorker; 1; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 1; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=1; input delivered=1; output reward=100
+WORKER_CARGO_PASS: InputWorker; 2; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 2; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=2; input delivered=2; output reward=200
+WORKER_CARGO_PASS: InputWorker; 3; zero body/cargo volume overlap
+WORKER_CARGO_PASS: DeliveryWorker; 3; zero body/cargo volume overlap
+WORKER_AUTO_PASS: capacity=3; input delivered=3; output reward=300
+WORKER_CONCURRENT_PASS: real station animation and both AI; existing player movement and camera follow
+WORKER_VISUAL_PLAY_PASS: hire, automatic pickup/transfer/delivery 1/2/3, geometry/material, concurrent workers/player/camera
+=== regression ===
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+GOAL_PROGRESS_PASS: 12 MainScene states including partial payments, all goals, no wrapping or mesh overflow.
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.
+SORTING_SCENE_PASS: existing large labels connected, one controller, no StatusCanvas, no competing label writer.
+SORTING_STATUS_PASS: base, input, output, processing exclusion, expansion 5->10, UI refresh. No saves used.
+SORTING_PAD_VIEW_PASS: before=(0.53304, 0.54355, 16.21873); after=(0.50042, 0.58583, 16.94329); delta=(-0.03262, 0.04227, 0.72456)
+PAD_GROUP_LAYOUT_PASS: staff pair, separate player pad, sorting pad separated in 16:9, matching trigger, no pad overlap.
+PAD_LAYOUT_PASS: 8 pads, 60 generated TMP meshes; all vertices inside local XZ +/-0.4, surface Y=0.55, no truncation. Scene not saved.
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.

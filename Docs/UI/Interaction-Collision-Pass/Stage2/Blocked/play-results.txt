@@ -1,0 +1,3 @@
+BLOCKED_ROUTE_RESULT pos=(11.00, 1.00, 3.00) movedAfterStop=0 cargo=1 reward=0 targetDistance=3.000022
+REJECT_CANDIDATE: swept stop and side approach alone cannot route around non-target floor boxes; requires bounded obstacle routing
+COLLISION_PLAY_PASS

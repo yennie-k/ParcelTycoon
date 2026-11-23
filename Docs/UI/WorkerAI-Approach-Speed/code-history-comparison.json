@@ -1,0 +1,9 @@
+{
+  "Assets/_Project/Scripts/Worker/InputWorkerAI.cs": {
+    "sameAsCheckpoint": true
+  },
+  "Assets/_Project/Scripts/Purchase/WorkerSpeedUpgradeZone.cs": {
+    "sameAsCheckpoint": true
+  },
+  "deliveryBeforeTaskSameAsCheckpoint": true
+}

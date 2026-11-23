@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "BootR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "ArmL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "ArmR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "LegR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "BootL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Scenes/MainScene.unity",
+    "part": "LegL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "LegR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "BootL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "ArmR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "ArmL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "LegL",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  },
+  {
+    "asset": "Assets/_Project/Prefabs/WorkerVisual.prefab",
+    "part": "BootR",
+    "restPositionPreserved": true,
+    "scalePreserved": true
+  }
+]

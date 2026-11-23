@@ -1,0 +1,16 @@
+{
+  "checkpoint": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "unchangedProtectedFiles": 618,
+  "changedExistingSceneBlocks": [
+    1104484183,
+    1104484186,
+    1416048418,
+    1416048420
+  ],
+  "newSceneBlocks": 4,
+  "commonVisualPrefab": true,
+  "primitiveCountPerWorker": 12,
+  "newPhysicsComponents": 0,
+  "playerUnchanged": true,
+  "previousUntrackedArtifactsPreserved": true
+}

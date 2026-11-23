@@ -22,6 +22,8 @@ public class ParcelBox : MonoBehaviour
     private Collider boxCollider;
     private Renderer boxRenderer;
 
+    private BoxCollider playerObstacle;
+
     private bool isCarried;
     private bool isInStation;
 
@@ -40,6 +42,14 @@ public class ParcelBox : MonoBehaviour
         currentState = BoxState.Unsorted;
 
         ChangeMaterial(unsortedMaterial);
+        // Retain the original pickup trigger; this solid only interacts with the player.
+        var obstacle = new GameObject("PlayerCollision");
+        obstacle.layer = LayerMask.NameToLayer("PlayerObstacle");
+        obstacle.transform.SetParent(transform, false);
+        playerObstacle = obstacle.AddComponent<BoxCollider>();
+        playerObstacle.size = Vector3.one * 0.96f; // Pickup trigger shell remains reachable.
+        playerObstacle.excludeLayers = ~(1 << LayerMask.NameToLayer("PlayerBody"));
+        RefreshPlayerCollision();
     }
 
     public void Initialize(BoxSpawner spawner)
@@ -73,6 +83,7 @@ public class ParcelBox : MonoBehaviour
             boxCollider.enabled = false;
         }
 
+        RefreshPlayerCollision();
         transform.SetParent(carryPoint);
 
         transform.localPosition = stackPosition;
@@ -101,6 +112,7 @@ public class ParcelBox : MonoBehaviour
 
         currentState = BoxState.Unsorted;
 
+        RefreshPlayerCollision();
         transform.SetParent(inputPoint);
 
         transform.position = worldPosition;
@@ -126,6 +138,7 @@ public class ParcelBox : MonoBehaviour
 
         currentState = BoxState.Sorting;
 
+        RefreshPlayerCollision();
         transform.SetParent(sortingPoint);
 
         transform.localPosition = Vector3.zero;
@@ -152,6 +165,7 @@ public class ParcelBox : MonoBehaviour
         isCarried = false;
         isInStation = false;
 
+        RefreshPlayerCollision();
         transform.SetParent(outputPoint);
 
         transform.position = worldPosition;
@@ -163,6 +177,12 @@ public class ParcelBox : MonoBehaviour
         {
             boxCollider.enabled = true;
         }
+    }
+
+    private void RefreshPlayerCollision()
+    {
+        if (playerObstacle != null)
+            playerObstacle.enabled = !isCarried && currentState != BoxState.Sorting;
     }
 
     private void ChangeMaterial(Material newMaterial)

@@ -1,0 +1,13 @@
+{
+  "checkpoint": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "unchangedExistingFiles": 501,
+  "changedSceneBlocks": [
+    662034452,
+    662034454
+  ],
+  "newSceneBlocks": 50,
+  "primitiveCount": 12,
+  "newColliderCount": 0,
+  "newRigidbodyCount": 0,
+  "previousUntrackedArtifactsPreserved": true
+}

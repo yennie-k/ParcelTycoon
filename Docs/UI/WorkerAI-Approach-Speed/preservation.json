@@ -1,0 +1,23 @@
+{
+  "comparedFiles": 1396,
+  "changedExistingFiles": [
+    "Assets\\_Project\\Scenes\\MainScene.unity",
+    "Assets\\_Project\\Scripts\\Worker\\WorkerAI.cs"
+  ],
+  "missingExistingFiles": [],
+  "modifiedSceneBlocks": [
+    "1416048416"
+  ],
+  "newSceneBlocks": [
+    "1416048422"
+  ],
+  "newRuntimeFiles": [
+    "Assets/_Project/Scripts/Worker/OutputWorkerApproach.cs",
+    "Assets/_Project/Scripts/Worker/OutputWorkerApproach.cs.meta"
+  ],
+  "noColliderRigidbodyLayerChanges": true,
+  "branch": "codex/ui-visual-pass-1",
+  "HEAD": "e9449aab2864cfb3efb7855dd6f61473875867f3",
+  "indexEmpty": true,
+  "diffCheck": "PASS"
+}

@@ -1,0 +1,132 @@
+LEVELING_PASS: 28 progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.
+PASS [순차 1] 예상 ID=SecondInbound, 실제 ID=SecondInbound
+PASS [순차 1] 패드 활성화 계약, 목표 ID=SecondInbound
+PASS [순차 2] 예상 ID=DeliveryWorker, 실제 ID=DeliveryWorker
+PASS [순차 2] 패드 활성화 계약, 목표 ID=DeliveryWorker
+PASS [순차 3] 예상 ID=InputWorker, 실제 ID=InputWorker
+PASS [순차 3] 패드 활성화 계약, 목표 ID=InputWorker
+PASS [순차 4] 예상 ID=BuyTwoUpgrades, 실제 ID=BuyTwoUpgrades
+PASS [순차 4] 패드 활성화 계약, 목표 ID=BuyTwoUpgrades
+PASS [순차 5] 예상 ID=WarehouseExpansion, 실제 ID=WarehouseExpansion
+PASS [순차 5] 패드 활성화 계약, 목표 ID=WarehouseExpansion
+PASS [순차 6] 예상 ID=AllUpgradesLevel2, 실제 ID=AllUpgradesLevel2
+PASS [순차 6] 패드 활성화 계약, 목표 ID=AllUpgradesLevel2
+PASS [순차 7] 예상 ID=AnyUpgradeMax, 실제 ID=AnyUpgradeMax
+PASS [순차 7] 패드 활성화 계약, 목표 ID=AnyUpgradeMax
+PASS [순차 8] 예상 ID=AllUpgradesMax, 실제 ID=AllUpgradesMax
+PASS [순차 8] 패드 활성화 계약, 목표 ID=AllUpgradesMax
+PASS [순차 9] 예상 ID=Complete, 실제 ID=Complete
+PASS [순차 9] 패드 활성화 계약, 목표 ID=Complete
+PASS [one upgrade stays locked] 패드 활성화 계약, 목표 ID=BuyTwoUpgrades
+PASS [same upgrade twice unlocks warehouse] 패드 활성화 계약, 목표 ID=WarehouseExpansion
+PASS [missing input worker keeps warehouse locked] 패드 활성화 계약, 목표 ID=InputWorker
+PASS [창고 선구매, 초기 목표 유지] 예상 ID=SecondInbound, 실제 ID=SecondInbound
+PASS [창고 목표 건너뛰기] 예상 ID=BuyTwoUpgrades, 실제 ID=BuyTwoUpgrades
+PASS [분류/운반 선행 달성 건너뛰기] 예상 ID=AllUpgradesLevel2, 실제 ID=AllUpgradesLevel2
+PASS [선행 달성에도 세 업그레이드 유지] 패드 활성화 계약, 목표 ID=AllUpgradesLevel2
+PASS [완료 상태 복원 시 즉시 완료] 예상 ID=Complete, 실제 ID=Complete
+PASS [MAX지만 창고 미구매] 예상 ID=WarehouseExpansion, 실제 ID=WarehouseExpansion
+PASS [창고 목표 중 세 업그레이드 유지] 패드 활성화 계약, 목표 ID=WarehouseExpansion
+LEVELING_SAVE_PASS: MainScene money 0, warehouse 2500, delivery reward 100; old completed and partial purchases preserved; Save v3 JSON roundtrip. No user save accessed.
+PASS: MoneyManager 신규 기본 재화 0
+PASS: 기존 재화 복원 유지
+PASS: Goal SecondInbound / 실제 SecondInbound
+PASS: 패드 단계 0, 창고=False
+PASS: 직원 운반량은 창고 확장 전 잠김
+PASS: 직원 운반량은 창고 해금 구매 횟수에 미포함
+PASS: Goal DeliveryWorker / 실제 DeliveryWorker
+PASS: 패드 단계 1, 창고=False
+PASS: 패드 단계 1, 창고=False
+PASS: Goal InputWorker / 실제 InputWorker
+PASS: 패드 단계 2, 창고=False
+PASS: Goal BuyTwoUpgrades / 실제 BuyTwoUpgrades
+PASS: 패드 단계 3, 창고=False
+PASS: 1회 구매 계산
+PASS: 패드 단계 3, 창고=False
+PASS: 같은 종류 2회 구매 계산
+PASS: 패드 단계 3, 창고=True
+PASS: 다른 종류 2회 구매 계산
+PASS: Goal WarehouseExpansion / 실제 WarehouseExpansion
+PASS: 패드 단계 3, 창고=True
+PASS: Goal AllUpgradesLevel2 / 실제 AllUpgradesLevel2
+PASS: 패드 단계 3, 창고=False
+PASS: 창고 확장 후 직원 운반량 해금
+PASS: Goal AllUpgradesLevel2 / 실제 AllUpgradesLevel2
+PASS: Goal AnyUpgradeMax / 실제 AnyUpgradeMax
+PASS: Goal AllUpgradesMax / 실제 AllUpgradesMax
+PASS: Goal AllUpgradesMax / 실제 AllUpgradesMax
+PASS: Goal Complete / 실제 Complete
+PASS: Goal WarehouseExpansion / 실제 WarehouseExpansion
+PASS: Goal BuyTwoUpgrades / 실제 BuyTwoUpgrades
+PASS: 패드 단계 3, 창고=False
+PASS: 분류 능력치 Lv.1
+PASS: 양 직원 속도 Lv.1
+PASS: 분류 능력치 Lv.2
+PASS: 양 직원 속도 Lv.2
+PASS: 분류 능력치 Lv.3
+PASS: 양 직원 속도 Lv.3
+PASS: 분류 능력치 Lv.4
+PASS: 양 직원 속도 Lv.4
+PASS: 운반 능력치 Lv.1
+PASS: 운반 능력치 Lv.2
+PASS: 운반 능력치 Lv.3
+PASS: 미확장 5/5
+PASS: 확장 반복 적용 10/10
+PASS: 기존 확장 부분 결제 유효 0
+PASS: 기존 결제액/재화 유지 0
+PASS: 기존 확장 부분 결제 유효 50
+PASS: 기존 결제액/재화 유지 50
+PASS: 기존 확장 부분 결제 유효 250
+PASS: 기존 결제액/재화 유지 250
+PASS: 기존 확장 부분 결제 유효 300
+PASS: 기존 결제액/재화 유지 300
+PASS: 300원에 구매한 기존 확장 재결제 없음
+PASS: v2 재화/구매/레벨/부분 결제 왕복
+PASS: v2 실제 능력치/부분 결제 복원
+PASS: 기존 구매 v2 왕복 후 확장 완료 유지
+PASS: 손상 v2 테스트 구성
+PASS: 손상 v2 본 파일 → 정상 백업 복구
+PASS: v1 → v3 신규 업그레이드 기본값
+PASS: v1 원본 백업 및 변환 후 재로드
+PASS: 본 파일/백업 손상 시 원본 보존
+PASS: v3 양 직원 능력치와 부분 결제 복원
+PASS: v3 MAX 복원
+PASS: 불완전한 v3 직원 운반량 → 정상 백업 복구
+PASS: 미래 버전과 정상 백업 보호
+PASS: 신규 게임 기본 출고 보상 ₩100
+PASS: Expansion Purchase 기본 결제 단위
+PASS: Expansion Purchase ₩300 실제 100원씩 결제 후 ₩200 잔액
+PASS: Expansion Purchase 기본 결제 단위
+PASS: Expansion Purchase ₩500 실제 100원씩 결제 후 ₩200 잔액
+PASS: Expansion Purchase 기본 결제 단위
+PASS: Expansion Purchase ₩1,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Expansion Purchase 기본 결제 단위
+PASS: Expansion Purchase ₩2,500 실제 100원씩 결제 후 ₩200 잔액
+PASS: Carry Upgrade 기본 결제 단위
+PASS: Carry Upgrade ₩800 실제 100원씩 결제 후 ₩200 잔액
+PASS: Carry Upgrade 기본 결제 단위
+PASS: Carry Upgrade ₩1,600 실제 100원씩 결제 후 ₩200 잔액
+PASS: Sorting Upgrade 기본 결제 단위
+PASS: Sorting Upgrade ₩500 실제 100원씩 결제 후 ₩200 잔액
+PASS: Sorting Upgrade 기본 결제 단위
+PASS: Sorting Upgrade ₩1,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Sorting Upgrade 기본 결제 단위
+PASS: Sorting Upgrade ₩2,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Worker Upgrade 기본 결제 단위
+PASS: Worker Upgrade ₩1,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Worker Upgrade 기본 결제 단위
+PASS: Worker Upgrade ₩2,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Worker Upgrade 기본 결제 단위
+PASS: Worker Upgrade ₩4,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Staff Carry Upgrade 기본 결제 단위
+PASS: Staff Carry Upgrade ₩2,000 실제 100원씩 결제 후 ₩200 잔액
+PASS: Staff Carry Upgrade 기본 결제 단위
+PASS: Staff Carry Upgrade ₩4,000 실제 100원씩 결제 후 ₩200 잔액
+ECONOMY_100_PASS: all 8 purchase pads and 14 price tiers retain whole ₩100 balances.
+PASS: MainScene 신규 재화 0
+PASS: MainScene 창고 가격 2500
+PASS: MainScene 창고 패드 연결
+PASS: MainScene 8개 패드의 결제 단위
+PASS: MainScene 직접/자동 출고 보상 ₩100
+ParcelTycoon 레벨링 검사 완료: PASS 99 / FAIL 0. 실제 저장 경로 접근 없음.
+WORKER_CARRY_PLAY_PASS: real-time pickup intervals, both workers collect 1/2/3, input waiting/transfer, deadline, partial payment and ₩100 per delivery.
