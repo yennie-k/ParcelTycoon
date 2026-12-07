@@ -151,10 +151,10 @@ public static class SortingStatusUIValidation
                 current.SetValue(station, box);
                 var routine = (IEnumerator)finish.Invoke(station, null);
                 routine.MoveNext(); routine.MoveNext();
-                Vector3 expected = output.position + Vector3.up * ((i % 5) * 1.05f) + Vector3.forward * (i / 5 * 1.5f);
-                Check(Vector3.Distance(expected, box.transform.position) < 0.001f, "unchanged output layout " + i);
+                Vector3 expected = output.position + Vector3.up * ((i % 5) * 1.05f) + Vector3.left * (i / 5 * 1.3f);
+                Check(Vector3.Distance(expected, box.transform.position) < 0.001f, "side-by-side output layout " + i);
             }
-            Debug.Log("INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, unchanged output.");
+            Debug.Log("INPUT_STACK_PASS: 1–10, both anchor stacks on actual renderer bounds, sorting/removal reindex, local rotation, side-by-side output.");
         }
         finally { UnityEngine.Object.DestroyImmediate(root); }
     }

@@ -7,6 +7,9 @@ public sealed class OutputPickupAccess : MonoBehaviour
     [SerializeField] private float maximumGap = 0.6f;
 
     [SerializeField] private Collider[] surfaces;
+    [SerializeField] private Collider frontSign;
+    [SerializeField] private float frontStandOff = 0.35f;
+    [SerializeField] private float frontBoxGap = 1.25f;
     private PlayerCarry player;
     private void Awake() => player = FindFirstObjectByType<PlayerCarry>();
     private void Update()
@@ -32,10 +35,10 @@ public sealed class OutputPickupAccess : MonoBehaviour
     }
     private void TryPickup(PlayerCarry carry)
     {
-        if (carry == null || carry.IsFull || !isActiveAndEnabled || Time.timeScale<=0f) return;
+        if (carry == null || carry.IsFull || outputPoint == null || !isActiveAndEnabled || Time.timeScale <= 0f) return;
         var body = carry.GetComponent<Collider>();
         ParcelBox nearest = null;
-        float gap = maximumGap;
+        float gap = IsAtFrontSign(body) ? frontBoxGap : maximumGap;
         foreach (var box in outputPoint.GetComponentsInChildren<ParcelBox>())
         {
             if (box.transform.parent != outputPoint || !box.IsAvailable ||
@@ -46,8 +49,18 @@ public sealed class OutputPickupAccess : MonoBehaviour
             float distance = Vector3.Distance(boxSurface, body.ClosestPoint(boxSurface));
             if (distance <= gap) { nearest = box; gap = distance; }
         }
-        if (nearest != null)
-            carry.SendMessage("OnTriggerStay", nearest.GetComponent<Collider>(),
-                SendMessageOptions.RequireReceiver);
+        if (nearest != null) carry.TryPickUpAvailableBox(nearest);
+    }
+
+    private bool IsAtFrontSign(Collider body)
+    {
+        if (frontSign == null || !frontSign.enabled) return false;
+        Bounds sign = frontSign.bounds;
+        Vector3 playerCenter = body.bounds.center;
+        // Extra reach only in the strip directly in front of the sign.
+        if (playerCenter.z >= sign.min.z || playerCenter.x < sign.min.x || playerCenter.x > sign.max.x)
+            return false;
+        Vector3 signSurface = frontSign.ClosestPoint(playerCenter);
+        return Vector3.Distance(signSurface, body.ClosestPoint(signSurface)) <= frontStandOff;
     }
 }

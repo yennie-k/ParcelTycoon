@@ -71,8 +71,12 @@ public class PlayerCarry : MonoBehaviour
     }
 
     // Trigger 안에 머무는 동안 계속 호출된다.
-    private void OnTriggerStay(Collider other)
+    private void OnTriggerStay(Collider other) => TryPickUpAvailableBox(other.GetComponent<ParcelBox>());
+
+    // Shared with the inbound pickup area. The caller supplies the nearby candidate.
+    public void TryPickUpAvailableBox(ParcelBox box)
     {
+        if (Time.timeScale <= 0f) return;
         // 최대 운반량이면 더 이상 줍지 않는다.
         if (IsFull)
         {
@@ -89,9 +93,6 @@ public class PlayerCarry : MonoBehaviour
         {
             return;
         }
-
-        ParcelBox box =
-            other.GetComponent<ParcelBox>();
 
         if (box == null)
         {

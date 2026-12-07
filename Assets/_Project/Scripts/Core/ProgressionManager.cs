@@ -31,8 +31,8 @@ public class ProgressionManager : MonoBehaviour
     {
         Loading = 0, ConfigurationMissing = 1,
         SecondInbound = 10, DeliveryWorker = 20, InputWorker = 30,
-        BuyTwoUpgrades = 35, WarehouseExpansion = 40, AllUpgradesLevel2 = 50,
-        AnyUpgradeMax = 70, AllUpgradesMax = 80, Complete = 90
+        SortingLevel2 = 25, BuyTwoUpgrades = 35, WarehouseExpansion = 40, AllUpgradesLevel2 = 50,
+        SortingLevel3 = 60, AnyUpgradeMax = 70, AllUpgradesMax = 80, Complete = 90
     }
 
     private sealed class GoalDefinition
@@ -49,10 +49,12 @@ public class ProgressionManager : MonoBehaviour
     {
         new GoalDefinition(GoalId.SecondInbound, "목표: 두 번째 입고 시설 해금", "Goal: Unlock second inbound"),
         new GoalDefinition(GoalId.DeliveryWorker, "목표: 출고 직원 고용", "Goal: Hire delivery worker"),
+        new GoalDefinition(GoalId.SortingLevel2, "목표: 분류 속도 Lv.2 달성", "Goal: Reach sorting speed Lv.2"),
         new GoalDefinition(GoalId.InputWorker, "목표: 입고 직원 고용", "Goal: Hire input worker"),
         new GoalDefinition(GoalId.BuyTwoUpgrades, "목표: 업그레이드 2회 구매", "Buy 2 Upgrades"),
         new GoalDefinition(GoalId.WarehouseExpansion, "목표: 창고 확장", "Goal: Expand warehouse"),
         new GoalDefinition(GoalId.AllUpgradesLevel2, "목표: 모든 업그레이드 Lv.2 이상 달성", "Goal: Reach Lv.2 in all upgrades"),
+        new GoalDefinition(GoalId.SortingLevel3, "목표: 분류 속도 Lv.3 달성", "Goal: Reach sorting speed Lv.3"),
         new GoalDefinition(GoalId.AnyUpgradeMax, "목표: 업그레이드 1종 MAX 달성", "Goal: Max out one upgrade"),
         new GoalDefinition(GoalId.AllUpgradesMax, "목표: 모든 업그레이드 MAX 달성", "Goal: Max out all upgrades")
     };
@@ -104,6 +106,8 @@ public class ProgressionManager : MonoBehaviour
         {
             case GoalId.SecondInbound: return secondInbound.activeSelf;
             case GoalId.DeliveryWorker: return deliveryWorker.activeSelf;
+            case GoalId.SortingLevel2: return sortingStation.SortingLevel >= 2;
+            case GoalId.SortingLevel3: return sortingStation.SortingLevel >= 3;
             case GoalId.InputWorker: return inputWorker.activeSelf;
             case GoalId.WarehouseExpansion: return warehouseExpansion.activeSelf;
             case GoalId.BuyTwoUpgrades: return PurchasedUpgradeCount >= RequiredUpgradePurchases;

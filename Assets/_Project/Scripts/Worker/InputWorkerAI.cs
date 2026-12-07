@@ -32,7 +32,13 @@ public class InputWorkerAI : MonoBehaviour
 
     [SerializeField] private SortingStation sortingStation;
 
-
+    [SerializeField] private BoxCollider[] supplyPlatforms;
+    private const float SupplyBoxHalfSize = 0.5f;
+    private const float PickupFacingTolerance = 4f;
+    private const float DepartureFacingTolerance = 45f;
+    private readonly SupplyWorkerPath supplyPath = new SupplyWorkerPath();
+    private readonly List<SupplyWorkerPath.Obstacle> travelAreas = new List<SupplyWorkerPath.Obstacle>(2);
+    private readonly List<SupplyWorkerPath.Obstacle> pickupAreas = new List<SupplyWorkerPath.Obstacle>(2);
     private WorkerState currentState;
 
     private ParcelBox targetBox;
@@ -77,6 +83,7 @@ public class InputWorkerAI : MonoBehaviour
 
     private void OnEnable()
     {
+        supplyPath.ClearRoute();
         RefreshCarriedBoxes();
         // Recover owned children if a runtime list was lost during a script reload.
         if (carryPoint != null)
@@ -111,6 +118,8 @@ public class InputWorkerAI : MonoBehaviour
 
     private void Update()
     {
+        if (Time.deltaTime <= 0f || !HasActiveStation) return;
+        RefreshSupplyClearance();
         RefreshCarriedBoxes();
         FinishCollectionIfNeeded();
         switch (currentState)
@@ -129,11 +138,11 @@ public class InputWorkerAI : MonoBehaviour
         }
     }
 
-    private int CollectionLimit => Mathf.Min(MaxCarryCount, Mathf.Max(0, sortingStation == null ? 0 : sortingStation.MaxInputCount - sortingStation.InputCount));
+    private bool HasActiveStation => sortingStation != null && sortingStation.gameObject.activeInHierarchy;
 
     private bool FinishCollectionIfNeeded()
     {
-        if (HasBox && (CarryCount >= CollectionLimit ||
+        if (HasBox && (CarryCount >= MaxCarryCount ||
             (collecting && Time.time >= collectionDeadline)))
         {
             collecting = false;
@@ -146,18 +155,6 @@ public class InputWorkerAI : MonoBehaviour
 
     private void SearchForBox()
     {
-        if (sortingStation == null)
-        {
-            return;
-        }
-
-        // 분류대 입력 공간이 꽉 찼으면
-        // 새로운 상자를 가지러 가지 않는다.
-        if (!sortingStation.CanAcceptInput)
-        {
-            return;
-        }
-        
         ParcelBox[] boxes =
             FindObjectsByType<ParcelBox>(
                 FindObjectsSortMode.None
@@ -165,6 +162,7 @@ public class InputWorkerAI : MonoBehaviour
 
         ParcelBox nearestBox = null;
         float nearestDistance = Mathf.Infinity;
+        float nearestBoxToPickup = Mathf.Infinity;
 
         foreach (ParcelBox box in boxes)
         {
@@ -180,15 +178,13 @@ public class InputWorkerAI : MonoBehaviour
                 continue;
             }
 
-            float distance =
-                HorizontalDistance(
-                    transform.position,
-                    box.transform.position
-                );
-
-            if (distance < nearestDistance)
+            if (!TryGetPickupDestination(box, out Vector3 destination, out _)) continue;
+            float distance = HorizontalDistance(transform.position, destination);
+            float boxToPickup = HorizontalDistance(box.transform.position, destination);
+            if (distance < nearestDistance || (distance == nearestDistance && boxToPickup < nearestBoxToPickup))
             {
                 nearestDistance = distance;
+                nearestBoxToPickup = boxToPickup;
                 nearestBox = box;
             }
         }
@@ -220,20 +216,143 @@ public class InputWorkerAI : MonoBehaviour
             return;
         }
 
-        MoveTowards(
-            targetBox.transform.position
-        );
-
-        float distance =
-            HorizontalDistance(
-                transform.position,
-                targetBox.transform.position
-            );
-
-        if (distance <= pickupDistance)
+        if (!TryGetPickupDestination(targetBox, out Vector3 destination, out bool supplyPickup))
         {
-            PickUpBox();
+            targetBox = null;
+            currentState = WorkerState.SearchingBox;
+            return;
         }
+
+        if (supplyPickup && HorizontalDistance(transform.position, destination) <= SupplyWorkerPath.Margin * 0.5f &&
+            CanStandForPickup(transform.position))
+        {
+            // Stop first, then align with the target stack before reparenting the parcel.
+            Vector3 facing = targetBox.transform.position - transform.position;
+            facing.y = 0f;
+            FaceDirection(facing);
+            if (Vector3.Angle(transform.forward, facing) <= PickupFacingTolerance) PickUpBox();
+            return;
+        }
+
+        if (!MoveTowards(destination))
+        {
+            targetBox = null;
+            currentState = WorkerState.SearchingBox;
+            return;
+        }
+        if (!supplyPickup && HorizontalDistance(transform.position, destination) <= pickupDistance)
+            PickUpBox();
+    }
+
+    private bool TryGetPickupDestination(ParcelBox box, out Vector3 destination, out bool supplyPickup)
+    {
+        destination = box.transform.position;
+        supplyPickup = false;
+        Transform parent = box.transform.parent;
+        if (supplyPlatforms != null && parent != null && parent.TryGetComponent(out BoxSpawner spawner))
+        {
+            Vector3 spawn = spawner.transform.position;
+            foreach (BoxCollider platform in supplyPlatforms)
+            {
+                if (!TryGetDeckBounds(platform, out Bounds deck)) continue;
+                spawn.y = 0f;
+                if (!deck.Contains(spawn)) continue;
+                supplyPickup = true;
+                return TryGetSupplyDock(GetSupplyClearance(deck, true).Bounds, out destination);
+            }
+        }
+        return supplyPath.CanStandAt(destination);
+    }
+
+    private void RefreshSupplyClearance()
+    {
+        travelAreas.Clear();
+        pickupAreas.Clear();
+        if (supplyPlatforms != null)
+        {
+            foreach (BoxCollider platform in supplyPlatforms)
+            {
+                if (!TryGetDeckBounds(platform, out Bounds deck)) continue;
+                SupplyWorkerPath.Obstacle carryingArea = GetSupplyClearance(deck, true);
+                pickupAreas.Add(carryingArea);
+                travelAreas.Add(HasBox ? carryingArea : GetSupplyClearance(deck, false));
+            }
+        }
+        supplyPath.SetAreas(travelAreas);
+    }
+
+    private static bool TryGetDeckBounds(BoxCollider platform, out Bounds deck)
+    {
+        deck = default;
+        if (platform == null || !platform.enabled || !platform.gameObject.activeInHierarchy) return false;
+
+        // Read the current transform, including moves before the next physics sync.
+        Transform deckTransform = platform.transform;
+        Vector3 half = platform.size * 0.5f;
+        Vector3 x = deckTransform.TransformVector(half.x, 0f, 0f);
+        Vector3 y = deckTransform.TransformVector(0f, half.y, 0f);
+        Vector3 z = deckTransform.TransformVector(0f, 0f, half.z);
+        Vector3 extent = new Vector3(
+            Mathf.Abs(x.x) + Mathf.Abs(y.x) + Mathf.Abs(z.x), 0.5f,
+            Mathf.Abs(x.z) + Mathf.Abs(y.z) + Mathf.Abs(z.z));
+        Vector3 center = deckTransform.TransformPoint(platform.center);
+        center.y = 0f;
+        deck = new Bounds(center, extent * 2f);
+        return true;
+    }
+
+    private SupplyWorkerPath.Obstacle GetSupplyClearance(Bounds deck, bool carrying)
+    {
+        float radius = TryGetComponent(out CapsuleCollider body) ? body.radius : 0f;
+        float bodyRadius = radius * Mathf.Max(Mathf.Abs(transform.lossyScale.x), Mathf.Abs(transform.lossyScale.z));
+        float x = deck.extents.x + bodyRadius;
+        float z = deck.extents.z + bodyRadius;
+        float diagonal = deck.extents.x + deck.extents.z + bodyRadius * SupplyWorkerPath.DiagonalScale;
+        if (carrying)
+        {
+            // The turning parcel sweeps a circle. Reserve that sweep around the stack without
+            // extending it into the empty diagonal corners of a square.
+            Vector3 offset = carryPoint != null ? carryPoint.localPosition : Vector3.zero;
+            float cargoRadius = new Vector2(
+                Mathf.Abs(offset.x) + SupplyBoxHalfSize,
+                Mathf.Abs(offset.z) + SupplyBoxHalfSize).magnitude;
+            float stackClearance = SupplyBoxHalfSize + cargoRadius;
+            x = Mathf.Max(x, stackClearance);
+            z = Mathf.Max(z, stackClearance);
+            diagonal = Mathf.Max(diagonal, SupplyBoxHalfSize * 2f + cargoRadius * SupplyWorkerPath.DiagonalScale);
+        }
+        return new SupplyWorkerPath.Obstacle(new Bounds(deck.center, new Vector3(2f * x, 1f, 2f * z)), diagonal);
+    }
+
+    private bool CanStandForPickup(Vector3 position)
+    {
+        foreach (SupplyWorkerPath.Obstacle area in pickupAreas)
+            if (area.Contains(position)) return false;
+        return true;
+    }
+
+    private bool TryGetSupplyDock(Bounds clearance, out Vector3 point)
+    {
+        const float margin = SupplyWorkerPath.Margin;
+        Vector3 center = clearance.center;
+        point = new Vector3(center.x, 0f, clearance.min.z - margin);
+        if (CanStandForPickup(point)) return true;
+
+        // Use an exposed side if the front becomes obstructed by a neighboring deck.
+        point = new Vector3(clearance.max.x + margin, 0f, center.z);
+        if (CanStandForPickup(point)) return true;
+        point = new Vector3(clearance.min.x - margin, 0f, center.z);
+        if (CanStandForPickup(point)) return true;
+        point = new Vector3(center.x, 0f, clearance.max.z + margin);
+        return CanStandForPickup(point);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        RefreshSupplyClearance();
+        Gizmos.color = Color.cyan;
+        foreach (SupplyWorkerPath.Obstacle area in pickupAreas)
+            if (TryGetSupplyDock(area.Bounds, out Vector3 point)) Gizmos.DrawWireSphere(point, 0.22f);
     }
 
     private void PickUpBox()
@@ -247,7 +366,7 @@ public class InputWorkerAI : MonoBehaviour
             return;
         }
         // Capacity may have changed while walking to this box.
-        if (CarryCount >= CollectionLimit)
+        if (CarryCount >= MaxCarryCount)
         {
             targetBox = null;
             currentState = HasBox ? WorkerState.MovingToSorting : WorkerState.SearchingBox;
@@ -294,22 +413,21 @@ public class InputWorkerAI : MonoBehaviour
 
         // 분류대에 공간이 없다면
         // 중앙까지 가지 않고 대기 위치로 이동
-        if (!sortingStation.CanAcceptInput)
-        {
-            if (waitingPoint != null)
-            {
-                MoveTowards(
-                    waitingPoint.position
-                );
-            }
+        bool canDeliver = sortingStation.CanAcceptInput;
+        Transform destination = canDeliver ? sortingZoneTarget : waitingPoint;
+        if (destination == null || MoveTowards(destination.position)) return;
 
+        // A relocated deck can cover the usual target. Keep delivery inside the existing
+        // trigger if an exposed part remains. A fully blocked handoff retains its cargo.
+        if (canDeliver && sortingZoneTarget.TryGetComponent(out BoxCollider trigger) && trigger.isTrigger &&
+            TryGetDeckBounds(trigger, out Bounds triggerArea) &&
+            supplyPath.TryGetClearPoint(destination.position, out Vector3 access, triggerArea))
+        {
+            MoveTowards(access);
             return;
         }
-
-        // 공간이 생기면 다시 SortingZone으로 이동
-        MoveTowards(
-            sortingZoneTarget.position
-        );
+        Vector3 wait = waitingPoint != null ? waitingPoint.position : destination.position;
+        if (!MoveTowards(wait) && supplyPath.TryGetClearPoint(wait, out Vector3 outside)) MoveTowards(outside);
 
         // 실제 상자 전달은
         // SortingZone Trigger가 담당한다.
@@ -319,8 +437,8 @@ public class InputWorkerAI : MonoBehaviour
     public bool TryTransferCarriedBox(SortingStation station)
     {
         RefreshCarriedBoxes();
-        if (!isActiveAndEnabled || currentState != WorkerState.MovingToSorting ||
-            station == null || station != sortingStation || !HasBox) return false;
+        if (Time.timeScale <= 0f || !isActiveAndEnabled || !HasActiveStation ||
+            currentState != WorkerState.MovingToSorting || station != sortingStation || !HasBox) return false;
         ParcelBox box = carriedBoxes[carriedBoxes.Count - 1];
         if (!station.TryAddInputBox(box)) return false;
         // Guard the station's early-return placement path if its input reference is missing.
@@ -331,19 +449,35 @@ public class InputWorkerAI : MonoBehaviour
         return true;
     }
 
-    private void MoveTowards(
+    private bool MoveTowards(
         Vector3 targetPosition)
     {
+        if (!supplyPath.TryGetWaypoint(transform.position, targetPosition, out Vector3 waypoint)) return false;
         Vector3 flatTarget =
             new Vector3(
-                targetPosition.x,
+                waypoint.x,
                 transform.position.y,
-                targetPosition.z
+                waypoint.z
             );
 
-        Vector3 direction =
-            flatTarget - transform.position;
+        Vector3 direction = flatTarget - transform.position;
+        FaceDirection(direction);
+        if (currentState == WorkerState.MovingToSorting && travelAreas.Count > 0 &&
+            Vector3.Angle(transform.forward, direction) > DepartureFacingTolerance) return true;
 
+        transform.position =
+            Vector3.MoveTowards(
+                transform.position,
+                flatTarget,
+                moveSpeed *
+                Time.deltaTime
+            );
+        return true;
+    }
+
+    private void FaceDirection(Vector3 direction)
+    {
+        direction.y = 0f;
         if (direction.sqrMagnitude > 0.001f)
         {
             Quaternion targetRotation =
@@ -360,14 +494,6 @@ public class InputWorkerAI : MonoBehaviour
                     Time.deltaTime
                 );
         }
-
-        transform.position =
-            Vector3.MoveTowards(
-                transform.position,
-                flatTarget,
-                moveSpeed *
-                Time.deltaTime
-            );
     }
 
     private float HorizontalDistance(

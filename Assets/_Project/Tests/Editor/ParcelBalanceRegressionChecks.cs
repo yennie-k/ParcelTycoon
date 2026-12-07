@@ -111,8 +111,8 @@ public static class ParcelBalanceRegressionChecks
             inbound.SetActive(true); goal(ProgressionManager.GoalId.DeliveryWorker); checkPads(1, false);
             carry.RestoreCarryLevel(3); checkPads(1, false); // Two early upgrades cannot bypass automation.
             carry.RestoreCarryLevel(1);
-            delivery.SetActive(true); goal(ProgressionManager.GoalId.InputWorker); checkPads(2, false);
-            input.SetActive(true); goal(ProgressionManager.GoalId.BuyTwoUpgrades); checkPads(3, false);
+            delivery.SetActive(true); goal(ProgressionManager.GoalId.SortingLevel2); checkPads(2, false);
+            input.SetActive(true); goal(ProgressionManager.GoalId.SortingLevel2); checkPads(3, false);
             sorting.RestoreSortingLevel(2); Check(manager.PurchasedUpgradeCount == 1, "1회 구매 계산"); checkPads(3, false);
             sorting.RestoreSortingLevel(3); Check(manager.PurchasedUpgradeCount == 2, "같은 종류 2회 구매 계산"); checkPads(3, true);
             sorting.RestoreSortingLevel(2); carry.RestoreCarryLevel(2);
@@ -121,7 +121,8 @@ public static class ParcelBalanceRegressionChecks
             expansion.SetActive(true); goal(ProgressionManager.GoalId.AllUpgradesLevel2); checkPads(3, false);
             Check(staffCarry.gameObject.activeSelf, "창고 확장 후 직원 운반량 해금");
             worker.RestoreWorkerLevel(2); goal(ProgressionManager.GoalId.AllUpgradesLevel2);
-            staffCarry.RestoreState(new UpgradeSaveData { level = 2 }); goal(ProgressionManager.GoalId.AnyUpgradeMax);
+            staffCarry.RestoreState(new UpgradeSaveData { level = 2 }); goal(ProgressionManager.GoalId.SortingLevel3);
+            sorting.RestoreSortingLevel(3); goal(ProgressionManager.GoalId.AnyUpgradeMax);
             staffCarry.RestoreState(new UpgradeSaveData { level = 3 }); goal(ProgressionManager.GoalId.AllUpgradesMax);
             staffCarry.RestoreState(new UpgradeSaveData { level = 2 });
             carry.RestoreCarryLevel(3); sorting.RestoreSortingLevel(4); worker.RestoreWorkerLevel(4);
@@ -130,7 +131,7 @@ public static class ParcelBalanceRegressionChecks
             expansion.SetActive(false); goal(ProgressionManager.GoalId.WarehouseExpansion);
             expansion.SetActive(true);
             sorting.RestoreSortingLevel(1); carry.RestoreCarryLevel(1); worker.RestoreWorkerLevel(1);
-            goal(ProgressionManager.GoalId.BuyTwoUpgrades); checkPads(3, false); // Old purchased expansion remains purchased.
+            goal(ProgressionManager.GoalId.SortingLevel2); checkPads(3, false); // Old purchased expansion remains purchased.
 
             for (int level = 1; level <= 4; level++)
             {

@@ -111,7 +111,7 @@ public static class WorkerCarryPlayModeValidation
         FinishPayment(zone);
         Check(zone.CurrentLevel == 3 && !zone.CanUpgrade && wallet.CurrentMoney == 0, "second purchase/MAX");
         foreach (var frame in CheckCollection(3, 5)) yield return frame;
-        foreach (var frame in CheckCollection(3, 2)) yield return frame;
+        foreach (var frame in CheckPartialTransfer()) yield return frame;
         foreach (var frame in CheckDeadline()) yield return frame;
 
         ParcelBox Candidate(MonoBehaviour worker, bool sorted)
@@ -128,7 +128,7 @@ public static class WorkerCarryPlayModeValidation
         {
             Check(input.MaxCarryCount == capacity && delivery.MaxCarryCount == capacity, "both capacities");
             station.SetStorageCapacity(inputSlots, 5);
-            int accepted = Mathf.Min(capacity, inputSlots);
+            int accepted = capacity;
             float lastInput = 0f, lastDelivery = 0f;
             for (int i = 0; i < capacity; i++)
             {
@@ -232,6 +232,75 @@ public static class WorkerCarryPlayModeValidation
             Call(delivery, "DeliverBox"); Call(delivery, "DeliverBox");
             Check(delivery.CarryCount == 0 && revenue.CurrentMoney - before == 100 * capacity, "delivery rewards paid once");
             while (inputPoint.childCount > 0) inputPoint.GetChild(0).SetParent(root.transform);
+        }
+
+        IEnumerable CheckPartialTransfer()
+        {
+            GameObject secondRoot = Child("Second input worker").gameObject;
+            var second = secondRoot.AddComponent<InputWorkerAI>();
+            second.enabled = false;
+            Set(second, "carryPoint", Child("Second carry point"));
+            Set(second, "sortingStation", station);
+            int CountOwned() => input.CarryCount + second.CarryCount;
+
+            foreach (int capacity in new[] { 1, 2, 3 })
+            foreach (int occupied in new[] { 8, 9, 10 })
+            {
+                input.SetMaxCarryCount(capacity);
+                second.SetMaxCarryCount(1);
+                while (inputPoint.childCount > 0) UnityEngine.Object.DestroyImmediate(inputPoint.GetChild(0).gameObject);
+                station.SetStorageCapacity(10, 10);
+                for (int i = 0; i < occupied; i++)
+                    Check(station.TryAddInputBox(Child("Existing input").gameObject.AddComponent<ParcelBox>()), "prefill input");
+
+                for (int i = 0; i < capacity; i++)
+                {
+                    Candidate(input, false);
+                    Call(input, "PickUpBox");
+                    Check(input.CarryCount == i + 1, "input pickup independent of free slots");
+                    float readyAt = Time.time + .31f;
+                    while (Time.time < readyAt) yield return null;
+                }
+                var sharedCandidate = Candidate(second, false);
+                Call(second, "PickUpBox");
+                Check(second.CarryCount == 1 && !sharedCandidate.IsAvailable, "second worker owns its parcel");
+                input.enabled = second.enabled = true;
+
+                int total = occupied + capacity + 1;
+                while (input.TryTransferCarriedBox(station)) { }
+                while (second.TryTransferCarriedBox(station)) { }
+                Check(station.InputCount == Mathf.Min(10, total) && CountOwned() + station.InputCount == total, "bounded partial transfer");
+                int pending = CountOwned();
+                Check(!input.TryTransferCarriedBox(station) && !second.TryTransferCarriedBox(station), "full station rejects both");
+                if (pending > 0)
+                {
+                    UnityEngine.Object.DestroyImmediate(inputPoint.GetChild(0).gameObject);
+                    total--;
+                    station.SetStorageCapacity(10, 10);
+                    Time.timeScale = 0;
+                    Check(!input.TryTransferCarriedBox(station) && !second.TryTransferCarriedBox(station), "pause retains pending cargo");
+                    Time.timeScale = 1;
+                    station.gameObject.SetActive(false);
+                    Check(!input.TryTransferCarriedBox(station) && !second.TryTransferCarriedBox(station), "inactive station retains pending cargo");
+                    station.gameObject.SetActive(true);
+                    bool first = input.TryTransferCarriedBox(station);
+                    bool next = second.TryTransferCarriedBox(station);
+                    Check(first != next && station.InputCount == 10 && CountOwned() == pending - 1,
+                        "one new slot is claimed exactly once by competing workers");
+                }
+                while (CountOwned() > 0)
+                {
+                    UnityEngine.Object.DestroyImmediate(inputPoint.GetChild(0).gameObject);
+                    total--;
+                    station.SetStorageCapacity(10, 10);
+                    Check(input.TryTransferCarriedBox(station) || second.TryTransferCarriedBox(station), "remaining parcel drains");
+                    Check(station.InputCount + CountOwned() == total, "parcel conservation throughout drain");
+                }
+                input.enabled = second.enabled = false;
+                Debug.Log($"PARTIAL_INPUT_PASS capacity={capacity} occupied={occupied}");
+            }
+            input.SetMaxCarryCount(3);
+            while (inputPoint.childCount > 0) UnityEngine.Object.DestroyImmediate(inputPoint.GetChild(0).gameObject);
         }
 
         IEnumerable CheckDeadline()

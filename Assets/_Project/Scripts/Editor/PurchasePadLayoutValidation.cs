@@ -36,7 +36,13 @@ public static class PurchasePadLayoutValidation
                 if (purchase && pad.name != "WarehouseExpansionZone")
                 {
                     var target = (GameObject)data.FindProperty("targetObject").objectReferenceValue;
-                    if (target == null || Vector2.Distance(XZ(pad.position), XZ(target.transform.position)) > 2.1f)
+                    if (pad.name == "PurchaseZone_300" && target != null)
+                    {
+                        Vector3 offset = pad.position - target.transform.position;
+                        if (Mathf.Abs(offset.x) > 0.01f || offset.z < 2.15f || offset.z > 2.35f)
+                            throw new Exception($"{pad.name}: expected centered access behind the second supply bay");
+                    }
+                    else if (target == null || Vector2.Distance(XZ(pad.position), XZ(target.transform.position)) > 2.1f)
                         throw new Exception($"{pad.name}: purchase target must appear beside its pad");
                 }
                 int cost = data.FindProperty(purchase ? "purchaseCost" : "baseCost").intValue;

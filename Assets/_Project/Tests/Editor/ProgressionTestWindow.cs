@@ -18,9 +18,9 @@ public class ProgressionTestWindow : EditorWindow
     private Vector2 scroll;
     private static readonly ProgressionManager.GoalId[] Expected = {
         ProgressionManager.GoalId.SecondInbound, ProgressionManager.GoalId.DeliveryWorker,
-        ProgressionManager.GoalId.InputWorker, ProgressionManager.GoalId.BuyTwoUpgrades,
+        ProgressionManager.GoalId.SortingLevel2, ProgressionManager.GoalId.InputWorker, ProgressionManager.GoalId.BuyTwoUpgrades,
         ProgressionManager.GoalId.WarehouseExpansion, ProgressionManager.GoalId.AllUpgradesLevel2,
-        ProgressionManager.GoalId.AnyUpgradeMax, ProgressionManager.GoalId.AllUpgradesMax,
+        ProgressionManager.GoalId.SortingLevel3, ProgressionManager.GoalId.AnyUpgradeMax, ProgressionManager.GoalId.AllUpgradesMax,
         ProgressionManager.GoalId.Complete };
 
     [MenuItem("Tools/ParcelTycoon/Progression Test")]
@@ -137,12 +137,14 @@ public class ProgressionTestWindow : EditorWindow
         switch (index) {
             case 1: f.inbound.SetActive(true); break;
             case 2: f.delivery.SetActive(true); break;
-            case 3: f.input.SetActive(true); break;
-            case 4: f.sorting.RestoreSortingLevel(2); f.carry.RestoreCarryLevel(2); break;
-            case 5: f.expansion.SetActive(true); break;
-            case 6: f.worker.RestoreWorkerLevel(2); f.workerCarry.RestoreState(new UpgradeSaveData { level = 2 }); break;
-            case 7: f.carry.RestoreCarryLevel(f.carry.MaxCarryLevel); break;
-            case 8: f.sorting.RestoreSortingLevel(f.sorting.MaxSortingLevel); f.carry.RestoreCarryLevel(f.carry.MaxCarryLevel); f.worker.RestoreWorkerLevel(4); f.workerCarry.RestoreState(new UpgradeSaveData { level = 3 }); break;
+            case 3: f.sorting.RestoreSortingLevel(2); break;
+            case 4: f.input.SetActive(true); break;
+            case 5: f.carry.RestoreCarryLevel(2); break;
+            case 6: f.expansion.SetActive(true); break;
+            case 7: f.worker.RestoreWorkerLevel(2); f.workerCarry.RestoreState(new UpgradeSaveData { level = 2 }); break;
+            case 8: f.sorting.RestoreSortingLevel(3); break;
+            case 9: f.carry.RestoreCarryLevel(f.carry.MaxCarryLevel); break;
+            case 10: f.sorting.RestoreSortingLevel(f.sorting.MaxSortingLevel); f.worker.RestoreWorkerLevel(4); f.workerCarry.RestoreState(new UpgradeSaveData { level = 3 }); break;
         }
     }
 
@@ -211,16 +213,16 @@ public class ProgressionTestWindow : EditorWindow
         Reset(f);
         for (int i = 0; i < Expected.Length; i++)
         {
-            Advance(f, i); Check(f, "순차 " + (i + 1), Expected[i]); CheckPads(f, "순차 " + (i + 1), Math.Min(i, 3));
+            Advance(f, i); Check(f, "순차 " + (i + 1), Expected[i]); CheckPads(f, "순차 " + (i + 1), i <= 2 ? i : i == 3 ? 2 : 3);
         }
-        step = 8; sequentialState = true;
+        step = Expected.Length - 1; sequentialState = true;
     }
 
     private void Skips(Fixture f)
     {
         Reset(f); f.expansion.SetActive(true);
         Check(f, "창고 선구매, 초기 목표 유지", Expected[0]);
-        for (int i = 1; i <= 3; i++) Advance(f, i);
+        for (int i = 1; i <= 4; i++) Advance(f, i);
         Check(f, "창고 목표 건너뛰기", ProgressionManager.GoalId.BuyTwoUpgrades);
         f.sorting.RestoreSortingLevel(3); f.carry.RestoreCarryLevel(2);
         Check(f, "분류/운반 선행 달성 건너뛰기", ProgressionManager.GoalId.AllUpgradesLevel2);
@@ -230,6 +232,12 @@ public class ProgressionTestWindow : EditorWindow
         f.expansion.SetActive(false);
         Check(f, "MAX지만 창고 미구매", ProgressionManager.GoalId.WarehouseExpansion);
         CheckPads(f, "창고 목표 중 세 업그레이드 유지", 3);
+        f.expansion.SetActive(true);
+        f.sorting.RestoreSortingLevel(1);
+        Check(f, "직원 업그레이드 편중 시 분류 Lv.2 우선", ProgressionManager.GoalId.SortingLevel2);
+        CheckPads(f, "분류 우선 목표 중 기존 업그레이드 패드 유지", 3);
+        f.sorting.RestoreSortingLevel(2);
+        Check(f, "직원 MAX 복원 후 분류 Lv.3 우선", ProgressionManager.GoalId.SortingLevel3);
         step = 3; sequentialState = false;
     }
 
@@ -250,7 +258,7 @@ public class ProgressionTestWindow : EditorWindow
             f.input.SetActive(false); window.CheckPads(f, "missing input worker keeps warehouse locked", 2);
             window.Skips(f);
             if (window.failed != 0) throw new Exception(window.report);
-            Debug.Log($"LEVELING_PASS: {window.passed} progression/Goal/pad assertions, all nine goals, same-tier repeated purchase, restored completion skips.\n" + window.report);
+            Debug.Log($"LEVELING_PASS: {window.passed} progression/Goal/pad assertions, all eleven goals, same-tier repeated purchase, restored completion skips.\n" + window.report);
         }
         finally { DestroyImmediate(window); EditorSceneManager.CloseScene(scene, true); }
         ValidateMainAndLegacy();
@@ -300,10 +308,10 @@ public class ProgressionTestWindow : EditorWindow
         Restore(ProgressionManager.GoalId.DeliveryWorker, false, 250);
         Check(ProgressionManager.GoalId.DeliveryWorker, "남은 금액 ₩250", "Remaining ₩250");
         Restore(ProgressionManager.GoalId.DeliveryWorker, true);
+        Check(ProgressionManager.GoalId.SortingLevel2, "Lv.1 / Lv.2");
+        sorting.RestoreSortingLevel(2);
         Check(ProgressionManager.GoalId.InputWorker, "₩1,000");
         Restore(ProgressionManager.GoalId.InputWorker, true);
-        Check(ProgressionManager.GoalId.BuyTwoUpgrades, "0 / 2");
-        sorting.RestoreSortingLevel(2);
         Check(ProgressionManager.GoalId.BuyTwoUpgrades, "1 / 2");
         sorting.RestoreSortingLevel(3);
         Check(ProgressionManager.GoalId.WarehouseExpansion, "₩2,500");
@@ -315,6 +323,9 @@ public class ProgressionTestWindow : EditorWindow
             "분류 속도 Lv.3 · 플레이어 운반량 Lv.1\n직원 이동 속도 Lv.2 · 직원 운반량 Lv.1", "Sorting speed Lv.3 / Player carry Lv.1\nStaff speed Lv.2 / Staff carry Lv.1");
         carry.RestoreCarryLevel(2);
         workerCarry.RestoreState(new UpgradeSaveData { level = 2 });
+        sorting.RestoreSortingLevel(2);
+        Check(ProgressionManager.GoalId.SortingLevel3, "Lv.2 / Lv.3");
+        sorting.RestoreSortingLevel(3);
         Check(ProgressionManager.GoalId.AnyUpgradeMax,
             "분류 속도 Lv.3/4 · 플레이어 운반량 Lv.2/3\n직원 이동 속도 Lv.2/4 · 직원 운반량 Lv.2/3", "Sorting speed Lv.3/4 / Player carry Lv.2/3\nStaff speed Lv.2/4 / Staff carry Lv.2/3");
         sorting.RestoreSortingLevel(4); carry.RestoreCarryLevel(3);
@@ -397,7 +408,7 @@ public class ProgressionTestWindow : EditorWindow
         using (new EditorGUI.DisabledScope(!running))
         {
             if (GUILayout.Button("현재 단계 확인")) Run(f => Check(f, "현재 단계", Expected[step]));
-            if (GUILayout.Button("다음 단계 진행")) Run(f => { if (!sequentialState) { Reset(f); step = 0; sequentialState = true; } else if (step < 8) Advance(f, ++step); Check(f, "단계 " + (step + 1), Expected[step]); });
+            if (GUILayout.Button("다음 단계 진행")) Run(f => { if (!sequentialState) { Reset(f); step = 0; sequentialState = true; } else if (step < Expected.Length - 1) Advance(f, ++step); Check(f, "단계 " + (step + 1), Expected[step]); });
             if (GUILayout.Button("전체 순차 검사")) { passed = failed = 0; report = "전체 순차 검사"; Run(Sequential); }
             if (GUILayout.Button("선행 달성 / 자동 건너뛰기 검사")) Run(Skips);
             if (GUILayout.Button("구매·업그레이드 패드 활성화 검사")) Run(f => CheckPads(f, "현재 패드", Math.Min(step, 3)));

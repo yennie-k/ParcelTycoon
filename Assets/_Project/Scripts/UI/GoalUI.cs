@@ -50,6 +50,8 @@ public class GoalUI : MonoBehaviour
 
     private (int, int, int, int, int, int, int, int) ReadProgress(GoalId goal)
     {
+        if (goal == GoalId.SortingLevel2 || goal == GoalId.SortingLevel3)
+            return progressionManager.UpgradeLevels;
         if (goal == GoalId.BuyTwoUpgrades) return (progressionManager.PurchasedUpgradeCount, 0, 0, 0, 0, 0, 0, 0);
         if (goal == GoalId.AllUpgradesLevel2 || goal == GoalId.AnyUpgradeMax || goal == GoalId.AllUpgradesMax)
             return progressionManager.UpgradeLevels;
@@ -59,6 +61,8 @@ public class GoalUI : MonoBehaviour
 
     private string FormatProgress(GoalId goal, (int A, int B, int C, int D, int E, int F, int G, int H) p, bool korean)
     {
+        if (goal == GoalId.SortingLevel2 || goal == GoalId.SortingLevel3)
+            return $"Lv.{p.A} / Lv.{(goal == GoalId.SortingLevel2 ? 2 : 3)}";
         if (goal == GoalId.BuyTwoUpgrades) return $"{p.A} / {ProgressionManager.RequiredUpgradePurchases}";
         if (goal == GoalId.AllUpgradesLevel2 || goal == GoalId.AnyUpgradeMax || goal == GoalId.AllUpgradesMax)
         {
